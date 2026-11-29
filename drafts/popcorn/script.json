@@ -1,0 +1,53 @@
+{
+ "title": "Why Does Popcorn Pop?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Virot & Ponomarenko, 'Popcorn: critical temperature, jump and sound', J. R. Soc. Interface 2015 - https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+  "Royal Society blog, 'The science of popcorn' - https://royalsociety.org/blog/2015/02/the-science-of-popcorn/",
+  "Science News Explores, 'How popcorn got its pop' - https://www.snexplores.org/blog/eureka-lab/how-popcorn-got-its-pop",
+  "Science Buddies, 'Explore the POP in popcorn' - https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+  "Mental Floss, 'Why does popcorn pop?' - https://www.mentalfloss.com/article/32131/why-does-popcorn-pop"
+ ],
+ "lines": [
+  {
+   "text": "Why does a tiny, hard seed explode into popcorn?",
+   "caps": "why does a | tiny hard *seed | *explode into | *popcorn?",
+   "gap": 0.25
+  },
+  {
+   "text": "Every kernel is hiding a little bit of water,",
+   "caps": "every *kernel | is *hiding | a little bit | of *water",
+   "gap": 0.1
+  },
+  {
+   "text": "locked inside a tough shell.",
+   "caps": "*locked inside | a tough *shell"
+  },
+  {
+   "text": "Heat it, and that water turns into steam, so pressure builds,",
+   "caps": "*heat it | and that water | turns into *steam | so *pressure builds",
+   "gap": 0.1
+  },
+  {
+   "text": "until, at around one hundred and eighty degrees Celsius, the shell bursts!",
+   "caps": "until at *around | *one hundred | and *eighty | degrees *celsius | the shell *bursts!"
+  },
+  {
+   "text": "The soft, hot starch puffs out, and cools into a fluffy white flake.",
+   "caps": "the soft hot | *starch puffs out | and *cools into | a *fluffy | white *flake"
+  },
+  {
+   "text": "And that pop? Scientists found it comes from escaping steam, not the shell cracking!",
+   "caps": "and that *pop? | scientists *found | it comes from | escaping *steam | not the shell | *cracking!"
+  },
+  {
+   "text": "So, what's your pick: salty, or caramel?",
+   "caps": "so what's | your *pick? | *salty | or *caramel?"
+  }
+ ]
+}

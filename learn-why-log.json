@@ -285,6 +285,26 @@
    "date": "2026-11-28",
    "privacy": "private",
    "note": "English story-with-twist format, chosen because story Shorts (lighthouse 66%, Eiffel 69% avg viewed) retain far better than quick explainers (25-32%). Nyos English (khEPbvXwYHc) made public by Rutvi, 83 views in ~8h."
+  },
+  {
+   "id": "lvJnjVTX2E8",
+   "videoId": "lvJnjVTX2E8",
+   "title": "Why Does Popcorn Pop? 🍿 It's Not the Shell Cracking! #shorts",
+   "category": "Random (Sunday: kitchen science)",
+   "topic": "Why popcorn pops (water, tough hull, steam pressure, about 180°C, starch foam, pop sound from escaping vapour)",
+   "date": "2026-11-29",
+   "privacy": "private",
+   "url": "https://www.youtube.com/watch?v=lvJnjVTX2E8",
+   "format": "English audio af_heart x1.0, word captions (timed inside voice lines, Whisper unavailable), 28.4 s, bright look, 8 lines, salty/caramel question",
+   "status": "uploaded private by the daily task, awaiting Rutvi to publish in Studio",
+   "sources": [
+    "Virot & Ponomarenko, 'Popcorn: critical temperature, jump and sound', J. R. Soc. Interface 2015 - https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+    "Royal Society blog, 'The science of popcorn' - https://royalsociety.org/blog/2015/02/the-science-of-popcorn/",
+    "Science News Explores, 'How popcorn got its pop' - https://www.snexplores.org/blog/eureka-lab/how-popcorn-got-its-pop",
+    "Science Buddies, 'Explore the POP in popcorn' - https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+    "Mental Floss, 'Why does popcorn pop?' - https://www.mentalfloss.com/article/32131/why-does-popcorn-pop"
+   ],
+   "notes": "Left out kernel pressure value and moisture percentage (not needed). Britannica gives about 200°C where the study and other sources give about 180°C; video says 'around 180'."
   }
  ],
  "learnings": [
@@ -302,7 +322,8 @@
   "Nov 21 (Rutvi): if any video passes ~50,000 views, make several follow-ups on the same topic/structure type and tell Rutvi. Long-form goal: 10-12 min Hindi videos (16:9, public watch hours count toward the 4,000-hour YPP path; Shorts watch time does not). First long-form sample planned: Pamban Bridge, Private. Daily Shorts continue from Nov 22.",
   "Nov 22 weekly review (13:48Z, live YouTube API): all 6 channel videos are PUBLIC, none private; channel 2,762 views, 6 subs. Views/age: Eiffel 1,293 @7d (17 likes, 69% avg viewed); Lighthouse 1,338 @3d (22 likes, 66%); Mincemeat 133 @6d (2 likes, 40%; it IS published, earlier note saying unpublished was wrong); Howrah Hindi Short 574 @32h (3 likes); Plane window Hindi Short 186 @7h (1 like); Bird game long 1 view @8.5h. 0 comments on every video. The 4-video hook test videos (Emu War, Pig War, Forger v2) are not on the channel, so the test has no data yet. Learnings: curiosity 'how it works' + number/date hook (Lighthouse) and famous subject (Eiffel) each reach ~1.3k; obscure WWII (Mincemeat) stays ~130; Hindi Shorts early pace is healthy vs Mincemeat but ages differ so wait for equal ages. No comments on any video: ask a yes/no question on screen. Analytics API reachable (video dimension needs maxResults); policy/copyright notices are not visible via API.",
   "Nov 26 channel check: pressure cooker (sIi3BDM4-FA, published Nov 24) and rocket no-air (2fMsegwZUec, Nov 25) are on the channel and public; thermos is not on the channel. No private videos. 10 subs, 4,603 channel views. Upload 429 again (Nov 24, 25, 26).",
-  "Nov 27 channel check: all earlier uploads are public (Rutvi published Nov 26 gorilla and Nov 25 rocket). YouTube upload via Zapier worked again today (no 429)."
+  "Nov 27 channel check: all earlier uploads are public (Rutvi published Nov 26 gorilla and Nov 25 rocket). YouTube upload via Zapier worked again today (no 429).",
+  "Nov 29 channel check (YouTube API, about 11:10 IST): only Ramanujan eCvgJ0Udz5A was private before today's upload. Views: iron pillar 186, Nyos English 89, gorilla 233, rocket no-air 677, lighthouse 1350, Eiffel 1299. No video near 50,000."
  ],
  "research": [
   {
