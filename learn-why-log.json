@@ -305,6 +305,16 @@
     "Mental Floss, 'Why does popcorn pop?' - https://www.mentalfloss.com/article/32131/why-does-popcorn-pop"
    ],
    "notes": "Left out kernel pressure value and moisture percentage (not needed). Britannica gives about 200°C where the study and other sources give about 180°C; video says 'around 180'."
+  },
+  {
+   "id": "2r1gOg1OkOE",
+   "title": "Why Do Fingers Wrinkle in Water? It's Your Nerves! 🖐️ #shorts",
+   "category": "Human Body (Monday)",
+   "topic": "Why fingers wrinkle in water (nerves, narrowing blood vessels, nerve damage, wet-grip debate, repeatable pattern)",
+   "date": "2026-11-30",
+   "privacy": "private",
+   "format": "English audio af_heart x1.0, word captions (timed inside voice lines, Whisper unavailable), 27.5 s, bright look, 8 lines, fingers/toes question",
+   "url": "https://www.youtube.com/watch?v=2r1gOg1OkOE"
   }
  ],
  "learnings": [
@@ -363,7 +373,11 @@
    "date": "2026-11-28",
    "note": "India Saturday. Hindi Shorts since 7 Nov: railway 'why' leads (stones under tracks 1.41M and 1.18M, tilted train wheel 704k, 25kV wire in rain 499k and 132k, track gaps about 45k); Bay of Bengal cyclones 171k and 48k; Sriharikota 'why' mostly under 17k; monsoon under 2k. 7-day IN science/tech chart is gadgets, no India science news. Picked track stones (ballast): everyday question Indians know, not made by us, clear diagrams. Skipped cyclones (recent storms caused deaths). Our views: rocket no-air 677 (about 3d), gorilla 232 (2d), iron pillar 183 (19h). Analytics avg viewed (1-28 Nov): rocket no-air 28%, pressure cooker 47%, gorilla 47%, Howrah 110%. Ideas next: why train wheels are tilted, why Bay of Bengal gets more cyclones (calm moment), Sriharikota."
   },
-  "Nov 28 analytics (Nov15-28): avg view %: lighthouse 66, Eiffel 69, Howrah 110 (loops), pressure cooker 47, gorilla 47, rocket 28, airplane 32, rocket engine 25. Story-with-twist, short, English retains best. Make stories, not plain explainers."
+  "Nov 28 analytics (Nov15-28): avg view %: lighthouse 66, Eiffel 69, Howrah 110 (loops), pressure cooker 47, gorilla 47, rocket 28, airplane 32, rocket engine 25. Story-with-twist, short, English retains best. Make stories, not plain explainers.",
+  {
+   "date": "2026-11-30",
+   "note": "Human Body Monday. Picked wrinkly fingers (everyday question, not made by us; several recent Shorts exist on it). Channel check (YouTube Data API about 11:10 IST): all earlier uploads on the channel are public; Ramanujan eCvgJ0Udz5A and Nyos EhlOCl44KuY are not returned. Views: popcorn 1259 (13 likes, about 16h after upload), lighthouse 1350, Eiffel 1300, rocket space 677, Howrah 580, cooker 470, gorilla 232, iron pillar 188, Nyos English 116. No video near 50,000. Popcorn (English, bright, everyday 'why') is the fastest start so far."
+  }
  ],
  "rutvi_feedback": [
   {
