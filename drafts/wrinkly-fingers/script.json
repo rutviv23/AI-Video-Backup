@@ -1,0 +1,26 @@
+{
+ "title": "Why Do Fingers Wrinkle in Water?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "Nature, 'Science gets a grip on wrinkly fingers' (2013) - https://www.nature.com/articles/nature.2013.12175",
+  "The Scientist, 'The science behind pruney fingers' - https://www.the-scientist.com/the-science-behind-pruney-fingers-71410",
+  "Popular Science, 'Why do fingers wrinkle in water?' - https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/",
+  "PLOS ONE 2014 (no grip benefit found) - https://pubmed.ncbi.nlm.nih.gov/24416318/",
+  "Science News Explores, 'Fingers wrinkle the same way' (2025) - https://www.snexplores.org/article/after-every-soak-fingers-wrinkle-and-always-the-same-way"
+ ],
+ "lines": [
+  { "text": "Wrinkly bath fingers? Your own nerves are doing that!", "caps": "*wrinkly | bath *fingers? | your own *nerves | are *doing that!", "gap": 0.2 },
+  { "text": "In water, tiny blood vessels under your skin get narrower,", "caps": "in *water | tiny blood *vessels | under your *skin | get *narrower", "gap": 0.08 },
+  { "text": "so the skin is pulled inward, into folds.", "caps": "so the *skin | is *pulled inward | into *folds" },
+  { "text": "Fingers with some kinds of nerve damage don't wrinkle!", "caps": "*fingers with | some kinds of | nerve *damage | don't *wrinkle!" },
+  { "text": "In one test, wrinkly fingers moved wet marbles faster.", "caps": "in one *test | wrinkly *fingers | moved wet *marbles | *faster" },
+  { "text": "But another found no extra grip, so scientists still debate why.", "caps": "but *another | found no | extra *grip | so *scientists | still *debate why" },
+  { "text": "A small study even saw the same wrinkle pattern come back!", "caps": "a small *study | even saw the | same wrinkle | *pattern | come *back!" },
+  { "text": "So, what wrinkles first on you: fingers, or toes?", "caps": "so what | wrinkles *first | on you | *fingers | or *toes?" }
+ ]
+}
