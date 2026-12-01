@@ -315,6 +315,26 @@
    "privacy": "private",
    "format": "English audio af_heart x1.0, word captions (timed inside voice lines, Whisper unavailable), 27.5 s, bright look, 8 lines, fingers/toes question",
    "url": "https://www.youtube.com/watch?v=2r1gOg1OkOE"
+  },
+  {
+   "id": "soiGPkJ8kDk",
+   "videoId": "soiGPkJ8kDk",
+   "title": "Why Do Astronauts Float? Gravity Isn't Gone! 🚀 #shorts",
+   "category": "Space (Tuesday)",
+   "topic": "Why astronauts float (gravity about 90% at ISS height, free fall, about 28,000 km/h sideways, about 90-minute orbit, 16 sunrises a day)",
+   "date": "2026-12-01",
+   "privacy": "private",
+   "url": "https://www.youtube.com/watch?v=soiGPkJ8kDk",
+   "format": "English audio af_heart x1.0, word captions (timed inside voice lines and anchored to pauses, Whisper unavailable), 29.2 s, bright look, 8 lines, sleep/eat floating question",
+   "status": "uploaded private by the daily task, awaiting Rutvi to publish in Studio",
+   "sources": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+    "https://iss.jaxa.jp/kids/en/space/101.html",
+    "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station",
+    "https://www.kennedyspacecenter.com/the-20-most-frequently-asked-questions-about-the-international-space-station/",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+   ],
+   "notes": "Sources differ slightly on station height (about 400-420 km) and speed (about 27,600-28,800 km/h); video and description say about 400 km and about 28,000 km/h."
   }
  ],
  "learnings": [
@@ -377,6 +397,10 @@
   {
    "date": "2026-11-30",
    "note": "Human Body Monday. Picked wrinkly fingers (everyday question, not made by us; several recent Shorts exist on it). Channel check (YouTube Data API about 11:10 IST): all earlier uploads on the channel are public; Ramanujan eCvgJ0Udz5A and Nyos EhlOCl44KuY are not returned. Views: popcorn 1259 (13 likes, about 16h after upload), lighthouse 1350, Eiffel 1300, rocket space 677, Howrah 580, cooker 470, gorilla 232, iron pillar 188, Nyos English 116. No video near 50,000. Popcorn (English, bright, everyday 'why') is the fastest start so far."
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Space Tuesday. Picked why astronauts float (everyday question, not made by us). Channel check (YouTube Data API about 11:10 IST): all 14 earlier uploads on the channel are public; 13 subs, 6,770 channel views. Views: popcorn 1246 (about 2d, 15 likes), wrinkly fingers 73 (about 18h), lighthouse 1350, Eiffel 1300, rocket space 678, Howrah 580, cooker 471. 0 comments on all. No video near 50,000."
   }
  ],
  "rutvi_feedback": [
