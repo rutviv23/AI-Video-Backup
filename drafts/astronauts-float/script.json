@@ -1,0 +1,26 @@
+{
+ "title": "Why Do Astronauts Float?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "NASA, What Is Microgravity? - https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "JAXA kids, The ever-flying ball - https://iss.jaxa.jp/kids/en/space/101.html",
+  "ESA, Where is the International Space Station? - https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station",
+  "Kennedy Space Center Visitor Complex, ISS FAQ - https://www.kennedyspacecenter.com/the-20-most-frequently-asked-questions-about-the-international-space-station/",
+  "NASA, Space Station Facts and Figures - https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ ],
+ "lines": [
+  { "text": "Astronauts don't float because gravity is gone!", "caps": "*astronauts | don't *float | because *gravity | is *gone!", "gap": 0.2 },
+  { "text": "At the space station, it's still about ninety percent as strong.", "caps": "at the *space | *station | it's *still | about *ninety | *percent | as *strong" },
+  { "text": "On a tower that tall, you wouldn't float at all.", "caps": "on a *tower | that *tall | you *wouldn't | *float at all" },
+  { "text": "The secret? The station, and everyone inside, is falling!", "caps": "the *secret? | the *station | and *everyone | *inside | is *falling!" },
+  { "text": "But it's also racing sideways, at about twenty eight thousand kilometers an hour.", "caps": "but it's also | *racing | *sideways | at about | *twenty eight | *thousand | *kilometers | an *hour" },
+  { "text": "So as it falls, the round Earth curves away, and it keeps missing!", "caps": "so as it *falls | the round *earth | curves *away | and it keeps | *missing!" },
+  { "text": "One lap takes about ninety minutes. That's sixteen sunrises a day!", "caps": "one *lap | takes about | *ninety minutes | that's *sixteen | *sunrises | a *day!" },
+  { "text": "So up there, would you rather sleep floating, or eat floating?", "caps": "so up *there | would you *rather | *sleep floating | or *eat floating?" }
+ ]
+}
