@@ -1,0 +1,49 @@
+{
+ "title": "Why Do Cats Always Land on Their Feet?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "LiveScience, 'How do cats land on their feet?' (inner ear senses position; cat bends at the waist and twists front and back halves in opposite directions; flexible spine; needs some height; do not drop cats)",
+  "Discover Magazine, 'Why do cats always land on their feet?' (Marey 1894 chronophotography at 12 frames per second showed the cat turns without a push; bend-and-twist model; not all cats are equally good at it)",
+  "Wikipedia, 'Falling cat problem' (Marey 1894: cat starts with no rotation, uses inertia of its own body; flexible spine lets it change shape)",
+  "Public Domain Review, 'Photographs of a Falling Cat (1894)' (Marey, 12 frames per second)"
+ ],
+ "lines": [
+  {
+   "text": "Drop a cat upside down, and it still lands on its feet. How?",
+   "caps": "drop a cat *upside down | and it lands on its *feet?"
+  },
+  {
+   "text": "Nobody pushes it. In eighteen ninety four, a scientist photographed one falling, twelve pictures a second.",
+   "caps": "*eighteen ninety four | a scientist *photographed one | *twelve pictures a second"
+  },
+  {
+   "text": "He saw the cat turn all by itself, with nothing to push against.",
+   "caps": "the cat turned *all by itself | with *nothing to push"
+  },
+  {
+   "text": "First, its inner ear tells it which way is down.",
+   "caps": "first its *inner ear | tells it which way is *down"
+  },
+  {
+   "text": "Then it bends in the middle, and twists its front half and back half in opposite directions.",
+   "caps": "then it *bends | and twists *front and back | in opposite *directions"
+  },
+  {
+   "text": "Tuck the legs in, stretch them out, and the cat flips around in a flash.",
+   "caps": "*tuck the legs in | *stretch them out | and *flip around"
+  },
+  {
+   "text": "It needs some space, and not every cat is good at it, so never try this at home.",
+   "caps": "it needs some *space | not every *cat is good at it | so never *try this | at home"
+  },
+  {
+   "text": "So what's cooler, the bendy spine, or the super ears? Tell us!",
+   "caps": "*bendy spine | or *super ears | tell us!"
+  }
+ ]
+}

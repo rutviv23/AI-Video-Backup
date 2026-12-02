@@ -335,6 +335,23 @@
     "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
    ],
    "notes": "Sources differ slightly on station height (about 400-420 km) and speed (about 27,600-28,800 km/h); video and description say about 400 km and about 28,000 km/h."
+  },
+  {
+   "topic": "Why cats always land on their feet (righting reflex: Marey 1894, inner ear, bend and twist)",
+   "date": "2026-12-02",
+   "videoId": "DIhvWSdSwHI",
+   "title": "Why Do Cats Always Land on Their Feet? 🐱 #shorts",
+   "category": "Animals (Wednesday)",
+   "format": "English audio af_heart, bright style, 35.9 s",
+   "privacy": "private",
+   "status": "private, awaiting Rutvi to publish in Studio",
+   "sources": [
+    "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet",
+    "https://www.discovermagazine.com/the-sciences/why-do-cats-always-land-on-their-feet",
+    "https://en.wikipedia.org/wiki/Falling_cat_problem",
+    "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
+   ],
+   "notes": "Lantern Tale copied from repo styles; Whisper blocked so captions use fallback spreading. Left out tail role and height numbers (only one source each). Note: K.sparkle size arg is a scale (~0.5), not pixels."
   }
  ],
  "learnings": [
