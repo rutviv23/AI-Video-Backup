@@ -1,0 +1,26 @@
+{
+ "title": "Why Can't You Tickle Yourself?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "Blakemore, Wolpert & Frith, Nature Neuroscience 1998, 'Central cancellation of self-produced tickle sensation' (brain scans: weaker response to self-produced touch; cerebellum)",
+  "Blakemore, Frith & Wolpert, J. Cognitive Neuroscience 1999 (robot touch: delays up to 200 ms made self-produced touch feel more tickly)",
+  "UCL News, 'Why can't I tickle myself?'",
+  "Scientific American, 'Why can't a person tickle himself?'",
+  "Britannica, 'Why can't you tickle yourself?'"
+ ],
+ "lines": [
+  {"text": "Try to tickle yourself. Why does it barely work?", "caps": "try to *tickle yourself | why does it | *barely work?"},
+  {"text": "Your brain guesses how your own moves will feel, before you feel them.", "caps": "your *brain guesses | how your own moves | will *feel"},
+  {"text": "A part at the back, called the cerebellum, helps make that guess.", "caps": "a part at the *back | called the *cerebellum | helps make that *guess"},
+  {"text": "So your brain turns the feeling down, and scans show a weaker response.", "caps": "your brain turns | the feeling *down | scans show a | *weaker response"},
+  {"text": "But then, scientists let people tickle their own hand through a robot.", "caps": "then *scientists | let people tickle | their own *hand | through a *robot"},
+  {"text": "When the robot waited just a fifth of a second, it felt more tickly!", "caps": "the robot *waited | just a *fifth | of a second | it felt *more tickly"},
+  {"text": "This filter probably helps you notice surprises, like a bug on your arm.", "caps": "this *filter | probably helps you | notice *surprises | like a *bug"},
+  {"text": "So who gets you worse, a friend or your family? Tell us!", "caps": "a *friend | or your *family? | *tell us!"}
+ ]
+}
