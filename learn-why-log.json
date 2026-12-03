@@ -352,6 +352,25 @@
     "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
    ],
    "notes": "Lantern Tale copied from repo styles; Whisper blocked so captions use fallback spreading. Left out tail role and height numbers (only one source each). Note: K.sparkle size arg is a scale (~0.5), not pixels."
+  },
+  {
+   "id": "-GQRsF_4YZA",
+   "videoId": "-GQRsF_4YZA",
+   "title": "Why Can't You Tickle Yourself? 🧠 #shorts",
+   "category": "Psychology (Thursday)",
+   "topic": "Why you can't tickle yourself (brain prediction, cerebellum, weaker brain response, robot delay experiment)",
+   "date": "2026-12-03",
+   "privacy": "private",
+   "url": "https://www.youtube.com/watch?v=-GQRsF_4YZA",
+   "format": "English audio af_heart x1.0, word captions (timed inside voice lines and anchored to pauses, Whisper unavailable), 30.7 s, bright look, 8 lines, friend/family question",
+   "status": "uploaded private by the daily task, awaiting Rutvi to publish in Studio",
+   "sources": [
+    "https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf",
+    "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself",
+    "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
+    "https://www.britannica.com/story/why-cant-you-tickle-yourself"
+   ]
   }
  ],
  "learnings": [
@@ -418,6 +437,10 @@
   {
    "date": "2026-12-01",
    "note": "Space Tuesday. Picked why astronauts float (everyday question, not made by us). Channel check (YouTube Data API about 11:10 IST): all 14 earlier uploads on the channel are public; 13 subs, 6,770 channel views. Views: popcorn 1246 (about 2d, 15 likes), wrinkly fingers 73 (about 18h), lighthouse 1350, Eiffel 1300, rocket space 678, Howrah 580, cooker 471. 0 comments on all. No video near 50,000."
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Psychology Thursday. Picked 'why can't you tickle yourself' (everyday question, not made by us). Channel check (YouTube Data API about 11:10 IST, views): cat flip 1372 (about 17h, 28 likes), astronauts 685 (2d), wrinkly fingers 73 (3d), popcorn 1247 (4d), lighthouse 1350. All earlier uploads returned by the uploads playlist are public. No video near 50,000. No new Hindi/YouTube competitor research this run."
   }
  ],
  "rutvi_feedback": [
