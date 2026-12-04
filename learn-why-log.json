@@ -371,6 +371,26 @@
     "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
     "https://www.britannica.com/story/why-cant-you-tickle-yourself"
    ]
+  },
+  {
+   "id": "i6j9rurifOA",
+   "videoId": "i6j9rurifOA",
+   "title": "Why Do Cars Roll Uphill at Ladakh's Magnetic Hill? 🚗 #shorts",
+   "category": "Mystery (Friday)",
+   "topic": "Ladakh Magnetic Hill (gravity hill illusion: road really slopes downhill, hidden horizon, 2003 tabletop models)",
+   "date": "2026-12-04",
+   "privacy": "private",
+   "url": "https://www.youtube.com/watch?v=i6j9rurifOA",
+   "format": "English audio af_heart x1.0, word captions (timed inside voice lines and anchored to pauses, Whisper unavailable), 28.8 s, bright look, 7 lines, eyes/spirit level question",
+   "status": "uploaded private by the daily task, awaiting Rutvi to publish in Studio",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/ladakh/leh/magnetic-hill",
+    "https://en.wikipedia.org/wiki/Magnetic_Hill_(India)",
+    "https://www.discovery.com/exploration/are-these-hills-in-india-magnetic--supernatural--or-just-an-illu",
+    "https://zenodo.org/records/1006741",
+    "https://www.sciencealert.com/these-gravity-defying-hills-are-one-of-the-weirdest-natural-phenomena-we-ve-seen"
+   ],
+   "notes": "Omitted altitude and distance (sources differ) and the road sign wording (one source)."
   }
  ],
  "learnings": [
@@ -441,6 +461,10 @@
   {
    "date": "2026-12-03",
    "note": "Psychology Thursday. Picked 'why can't you tickle yourself' (everyday question, not made by us). Channel check (YouTube Data API about 11:10 IST, views): cat flip 1372 (about 17h, 28 likes), astronauts 685 (2d), wrinkly fingers 73 (3d), popcorn 1247 (4d), lighthouse 1350. All earlier uploads returned by the uploads playlist are public. No video near 50,000. No new Hindi/YouTube competitor research this run."
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Mystery Friday. Picked Ladakh Magnetic Hill (known in India, everyday 'why', not made by us). Channel check (YouTube Data API about 11:15 IST, views): cat flip 1395 (about 2d, 28 likes), tickle yourself 180 (about 22h), astronauts 701 (3d), popcorn 1247, wrinkly fingers 73, iron pillar 189. All earlier uploads returned by the uploads playlist were public before this upload. No video near 50,000. No new Hindi/YouTube competitor research this run."
   }
  ],
  "rutvi_feedback": [
