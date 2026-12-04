@@ -1,0 +1,25 @@
+{
+ "title": "Why Do Cats Purr?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://www.livescience.com/animals/cats/why-do-cats-purr",
+  "https://www.scientificamerican.com/article/why-do-cats-purr/",
+  "https://www.aaha.org/resources/the-secret-feline-language-5-reasons-why-your-cat-purrs/",
+  "https://www.smithsonianmag.com/smart-news/how-do-cats-purr-scientists-may-now-have-an-answer-180983044/",
+  "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
+ ],
+ "lines": [
+  { "text": "Cats purr when they're happy, but also when they're scared, or hurt!", "caps": "cats *purr | when they're *happy | but also when | they're *scared | or *hurt!" },
+  { "text": "Tiny kittens purr too, and it helps them bond with their mom.", "caps": "tiny *kittens | purr too | and it helps | them *bond | with their *mom" },
+  { "text": "A cat can purr while breathing in, and out.", "caps": "a cat can *purr | while breathing *in | and *out" },
+  { "text": "Scientists long thought the brain had to twitch throat muscles for every single pulse.", "caps": "*scientists | long thought | the *brain | had to *twitch | throat muscles | for every *pulse" },
+  { "text": "But in a twenty twenty three lab test, cat voice boxes purred with no brain signals at all!", "caps": "but in a *twenty | twenty three *lab test | cat *voice boxes | *purred | with no *brain signals | at all!" },
+  { "text": "Tiny pads in the vocal cords may help, but the mystery isn't fully solved.", "caps": "tiny *pads | in the vocal *cords | may help | but the *mystery | isn't fully *solved" },
+  { "text": "So is your cat saying, I'm happy, or help me? Tell us!", "caps": "so is your *cat | saying | i'm *happy | or *help me? | tell us!" }
+ ]
+}
