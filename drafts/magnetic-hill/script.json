@@ -1,0 +1,25 @@
+{
+ "title": "Why Do Cars Roll Uphill at Magnetic Hill?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Incredible India (Ministry of Tourism), Magnetic Hill, Leh: https://www.incredibleindia.gov.in/en/ladakh/leh/magnetic-hill",
+  "Wikipedia, Magnetic Hill (India): https://en.wikipedia.org/wiki/Magnetic_Hill_(India)",
+  "Discovery, Are these hills in India magnetic, supernatural or just an illusion: https://www.discovery.com/exploration/are-these-hills-in-india-magnetic--supernatural--or-just-an-illu",
+  "Bressan, Garlaschelli and Barracano (2003), Antigravity hills are visual illusions, Psychological Science: https://zenodo.org/records/1006741",
+  "ScienceAlert on gravity hills: https://www.sciencealert.com/these-gravity-defying-hills-are-one-of-the-weirdest-natural-phenomena-we-ve-seen"
+ ],
+ "lines": [
+  { "text": "In Ladakh, there's a road where cars seem to roll uphill, all by themselves.", "caps": "in *ladakh | there's a *road | where cars seem | to roll *uphill | all by *themselves" },
+  { "text": "Near Leh, you shift into neutral, and your car starts creeping up.", "caps": "near *leh | you shift into *neutral | and your car | starts *creeping up" },
+  { "text": "Is there a giant magnet in the mountain? Nope.", "caps": "is there a | giant *magnet | in the mountain? | *nope" },
+  { "text": "It's a trick on your eyes. That road actually slopes downhill.", "caps": "it's a *trick | on your eyes | that road actually | slopes *downhill" },
+  { "text": "The mountains hide the true horizon, so your brain guesses what's level, and guesses wrong.", "caps": "the mountains *hide | the true *horizon | so your *brain | guesses what's *level | and guesses *wrong" },
+  { "text": "Scientists even recreated this illusion with tabletop models.", "caps": "*scientists | even recreated | this *illusion | with tabletop *models" },
+  { "text": "So what would you trust, your eyes, or a spirit level? Tell us!", "caps": "so what would | you *trust | your *eyes | or a *spirit level? | tell us!" }
+ ]
+}
