@@ -1,0 +1,24 @@
+{
+ "title": "Why Does Your Cat Stare at You?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://www.petmd.com/cat/behavior/why-does-my-cat-stare-at-me",
+  "https://www.chewy.com/education/cat/training-and-behavior/why-does-my-cat-stare-at-me",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/",
+  "https://www.sussex.ac.uk/news/article/53423-feline-friendly-how-to-build-rap-paw-with-your-cat-new-psychology-study"
+ ],
+ "lines": [
+  { "text": "Your cat is staring at you again. What does it want?", "caps": "your *cat | is *staring | at you again | what does | it *want?" },
+  { "text": "Sometimes it's simple: food, playtime, or your attention.", "caps": "sometimes | it's *simple | *food | *playtime | or your *attention" },
+  { "text": "A soft gaze with slow blinks can mean it feels safe with you.", "caps": "a soft *gaze | with slow *blinks | can mean | it feels *safe | with you" },
+  { "text": "In a twenty twenty study, cats narrowed their eyes more when people slow blinked at them.", "caps": "in a *twenty | twenty *study | cats *narrowed | their eyes more | when people | slow *blinked | at them" },
+  { "text": "They were even more likely to approach a stranger's hand afterwards.", "caps": "they were even | more *likely | to *approach | a stranger's *hand | afterwards" },
+  { "text": "But a hard stare, a stiff body, and raised fur? Back off!", "caps": "but a *hard stare | a *stiff body | and raised *fur? | *back off!" },
+  { "text": "So do you get the slow blink, or the hungry stare? Tell us!", "caps": "so do you get | the slow *blink | or the | *hungry stare? | tell us!" }
+ ]
+}
