@@ -1,0 +1,24 @@
+{
+  "title": "Why Is Jaipur Painted Pink?",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.25,
+  "music": "bed",
+  "sources": [
+    "Mental Floss, Why Jaipur's king painted his city pink: https://www.mentalfloss.com/article/542269/why-jaipurs-king-painted-his-city-pink-impress-prince-wales",
+    "CNN Travel, Jaipur, India's planned city: https://amp.cnn.com/cnn/travel/article/jaipur-india-planned-city",
+    "Britannica, Jaipur: https://www.britannica.com/place/Jaipur-India",
+    "Royal Collection Trust, the Prince of Wales's tour of India 1875-6: https://www.rct.uk/collection/stories/the-prince-of-waless-tour-of-india-in-1875-6/model-of-a-jaipur-house"
+  ],
+  "lines": [
+    { "text": "In India, a whole old city is painted pink. But why?", "caps": "in *india | a whole old city | is painted *pink | but *why?" },
+    { "text": "It's Jaipur, founded in seventeen twenty-seven as a carefully planned city.", "caps": "it's *jaipur | founded in | *seventeen twenty-seven | as a carefully | *planned city" },
+    { "text": "In eighteen seventy-six, Britain's Prince of Wales came to visit.", "caps": "in *eighteen seventy-six | britain's *prince | of wales | came to *visit" },
+    { "text": "So, as the popular story goes, the Maharaja had the city painted pink.", "caps": "so as the | popular *story goes | the *maharaja | had the city | painted *pink" },
+    { "text": "Why pink? It's seen as a colour of welcome.", "caps": "why *pink? | it's seen as | a colour of *welcome" },
+    { "text": "Soon after, keeping it pink became a rule, and the old city still wears it today.", "caps": "soon after | keeping it pink | became a *rule | and the old city | still *wears it today" },
+    { "text": "So what would you paint your city, pink or blue? Tell us!", "caps": "so what would | you *paint | your city | *pink or blue? | tell *us!" }
+  ]
+}
