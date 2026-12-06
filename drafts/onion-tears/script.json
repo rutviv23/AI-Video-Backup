@@ -1,0 +1,22 @@
+{
+  "title": "Why Do Onions Make You Cry?",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.25,
+  "music": "bed",
+  "sources": [
+    "ScienceABC, Why Do Onions Make You Cry: https://www.scienceabc.com/nature/onions-make-cry",
+    "Mental Floss, Why Do Onions Make You Cry: https://www.mentalfloss.com/science/chemistry/why-do-onions-make-you-cry"
+  ],
+  "lines": [
+    { "text": "Why does chopping an onion make you cry, when nothing sad is happening?", "caps": "why does an *onion | make you *cry | when nothing | is *sad?" },
+    { "text": "When you slice it, you break its cells, and an enzyme mixes with the onion's sulfur compounds.", "caps": "slicing breaks *cells | an *enzyme mixes | with *sulfur" },
+    { "text": "A second enzyme turns that into a gas, which floats right up to your eyes.", "caps": "a second enzyme | makes a *gas | that floats to your *eyes" },
+    { "text": "Nerves on the surface of your eye feel the sting, and your brain says, make tears!", "caps": "*nerves feel the sting | your brain says | make *tears" },
+    { "text": "Those tears are just washing the gas away, so don't rub your eyes, it spreads it around.", "caps": "tears *wash it away | don't *rub | your eyes" },
+    { "text": "And cooked onions barely sting, because heat stops that enzyme.", "caps": "cooked onions | barely *sting | heat stops the *enzyme" },
+    { "text": "So which makes you cry more, chopping onions, or sad movies?", "caps": "which makes you *cry | *onions | or *movies?" }
+  ]
+}
