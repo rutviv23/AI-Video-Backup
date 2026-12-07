@@ -1,0 +1,17 @@
+{
+ "title": "Why Does Ice Cream Give You Brain Freeze?",
+ "voice": "af_heart", "speed": 1.0, "lead": 0.3, "outro": 1.0, "gap": 0.22, "music": "bed",
+ "sources": [
+  "Cleveland Clinic, Brain Freeze: https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
+  "Johns Hopkins Medicine, How to Ease Brain Freeze: https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze"
+ ],
+ "lines": [
+  { "text": "Why does cold ice cream give you a headache in your forehead?", "caps": "why does *ice cream | give you a *headache | in your *forehead?" },
+  { "text": "It's called brain freeze, but your brain isn't freezing at all!", "caps": "it's called *brain freeze | but your brain | isn't *freezing" },
+  { "text": "Something very cold touches the roof of your mouth, or your throat.", "caps": "something very *cold | touches the *roof | of your mouth | or your *throat" },
+  { "text": "Blood vessels there suddenly change size, and a nerve sends a pain alarm.", "caps": "blood *vessels | suddenly change *size | and a *nerve | sends a pain *alarm" },
+  { "text": "Your brain mixes up the spot, so you feel it in your forehead.", "caps": "your brain *mixes up | the spot | so you feel it | in your *forehead" },
+  { "text": "Quick fix: press your tongue to the roof of your mouth, and warm it up.", "caps": "quick *fix | press your *tongue | to the *roof | and *warm it up" },
+  { "text": "So, are you team slow licks, or team giant bites?", "caps": "are you team | slow *licks | or giant *bites?" }
+ ]
+}
