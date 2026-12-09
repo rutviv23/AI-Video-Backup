@@ -1,0 +1,25 @@
+{
+ "title": "Why Is Your Dog's Nose Always Wet?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://vcahospitals.com/know-your-pet/why-do-dogs-have-wet-noses",
+  "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose",
+  "https://www.lunduniversity.lu.se/article/dogs-can-detect-heat-noses-study-finds",
+  "https://www.nature.com/articles/s41598-020-60439-y"
+ ],
+ "lines": [
+  { "text": "Why is your dog's nose always wet?", "caps": "why is your | *dog's nose | always *wet?" },
+  { "text": "Glands inside the nose make a thin layer of mucus,", "caps": "*glands | inside the nose | make a thin | layer of *mucus" },
+  { "text": "and smell chemicals stick to it, like glue.", "caps": "and smell | *chemicals | stick to it | like *glue" },
+  { "text": "Then your dog licks its nose to collect the smells.", "caps": "then your dog | *licks | its nose | to collect | the *smells" },
+  { "text": "No wonder dogs have up to three hundred million smell sensors. You have about six million.", "caps": "up to | three hundred *million | smell *sensors | you have | about six *million" },
+  { "text": "A twenty twenty study even found dogs can feel body heat with that cold, wet nose.", "caps": "a twenty twenty *study | even found | dogs can *feel | body *heat | with that nose" },
+  { "text": "But a dry nose after a nap? That's normal.", "caps": "but a *dry nose | after a nap | that's *normal" },
+  { "text": "So is your dog's nose usually wet, or dry? Tell us!", "caps": "so is your | dog's *nose | usually *wet | or *dry? | tell us!" }
+]
+}
