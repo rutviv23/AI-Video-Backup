@@ -1,0 +1,25 @@
+{
+ "title": "Why Are Yawns So Contagious?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://corporate.dukehealth.org/news/contagious-yawning-may-not-be-linked-empathy-still-largely-unexplained",
+  "https://www.nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx",
+  "https://www.nbcnews.com/news/amp/wbna39188900",
+  "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans"
+ ],
+ "lines": [
+  { "text": "Watch this big yawn. Feel one coming?", "caps": "watch this | big *yawn | feel one | *coming?" },
+  { "text": "In a Duke University study, two out of three adults caught yawns from a video.", "caps": "in a *Duke | University study | *two out of | three adults | caught *yawns | from a video" },
+  { "text": "Even reading about yawning can set you off.", "caps": "even *reading | about yawning | can set | you *off" },
+  { "text": "But little kids rarely catch them until about age four.", "caps": "but little *kids | rarely | catch them | until about | age *four" },
+  { "text": "And trying to hold it in can make the urge even stronger!", "caps": "and trying to | *hold it in | can make | the urge | even *stronger" },
+  { "text": "Your brain's movement area seems to copy it, like a reflex.", "caps": "your *brain's | movement area | seems to | *copy it | like a *reflex" },
+  { "text": "Why? Scientists still aren't sure. But even some dogs catch our yawns!", "caps": "*why? | scientists still | aren't *sure | but even | some *dogs | catch our yawns" },
+  { "text": "So did you just yawn: yes, or no?", "caps": "so did you | just *yawn | *yes | or *no?" }
+ ]
+}
