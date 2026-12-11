@@ -1,0 +1,44 @@
+{
+ "title": "Do Ships Really Vanish in the Bermuda Triangle?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/bermudatri.html",
+  "https://www.history.com/topics/folklore/bermuda-triangle",
+  "https://www.livescience.com/45846-bermuda-triangle-quiz-fact-vs-fiction.html"
+ ],
+ "lines": [
+  {
+   "text": "Does the Bermuda Triangle really swallow ships and planes?",
+   "caps": "does the | *Bermuda Triangle | really *swallow | ships and *planes?"
+  },
+  {
+   "text": "It's a patch of ocean between Miami, Bermuda and Puerto Rico.",
+   "caps": "it's a patch | of *ocean | between *Miami | *Bermuda | and Puerto *Rico"
+  },
+  {
+   "text": "In nineteen forty five, five Navy planes got lost there on a training flight.",
+   "caps": "in nineteen | forty *five | five *Navy | planes got *lost | there on a | training *flight"
+  },
+  {
+   "text": "Years later, a writer named it the Bermuda Triangle, and the legend grew.",
+   "caps": "years *later | a writer | *named it | the Bermuda | Triangle | and the | *legend grew"
+  },
+  {
+   "text": "But here's the twist. U.S. ocean experts say ships don't vanish there more than in other busy seas.",
+   "caps": "but here's | the *twist | U.S. ocean | *experts say | ships don't | *vanish there | more than in | other *busy seas"
+  },
+  {
+   "text": "It's crowded, it gets big storms, and the fast Gulf Stream can change the weather quickly.",
+   "caps": "it's *crowded | it gets | big *storms | and the fast | *Gulf Stream | can change | the weather | *quickly"
+  },
+  {
+   "text": "So would you sail through it: yes, or no?",
+   "caps": "so would you | *sail | through it | *yes | or *no?"
+  }
+ ]
+}
