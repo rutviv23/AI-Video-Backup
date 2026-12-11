@@ -1,0 +1,24 @@
+{
+ "title": "BOOM From a Clear Sky",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.15,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "https://www.usgs.gov/programs/earthquake-hazards/earthquake-booms-seneca-guns-and-other-sounds",
+  "https://en.wikipedia.org/wiki/Skyquake",
+  "https://www.nature.com/articles/053197a0"
+ ],
+ "lines": [
+  { "text": "Boom! A giant blast, from a clear, calm sky.", "caps": "*boom! | a giant *blast | from a clear | calm *sky" },
+  { "text": "No storm, no fire, and often nobody can find what made it.", "caps": "no *storm | no *fire | and often | *nobody can | find what | made it" },
+  { "text": "Over a hundred years ago, people in Bengal called them the Barisal guns.", "caps": "over a | *hundred years | ago | people in | *Bengal | called them | the *Barisal guns" },
+  { "text": "In America, similar booms are called Seneca guns.", "caps": "in *America | similar booms | are called | *Seneca guns" },
+  { "text": "Some come from small, shallow earthquakes, even ones you can't feel.", "caps": "some come | from small | shallow | *earthquakes | even ones | you can't *feel" },
+  { "text": "Others can be meteors, or jets flying faster than sound.", "caps": "others can be | *meteors | or *jets | flying faster | than *sound" },
+  { "text": "But some have never been explained!", "caps": "but some | have *never | been explained" },
+  { "text": "Have you ever heard one: yes, or no?", "caps": "have you ever | *heard one | *yes | or *no?" }
+ ]
+}
