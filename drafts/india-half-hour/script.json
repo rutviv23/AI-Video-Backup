@@ -1,0 +1,24 @@
+{
+ "title": "Why India's Time Is Half an Hour Off",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.15,
+ "outro": 1.0,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Time_in_India",
+  "https://www.drishtiias.com/to-the-points/paper1/2-time-zones-in-india",
+  "https://www.tribuneindia.com/news/anniversary/clock-that-governs-a-billion-lives/amp",
+  "https://scienceinsights.org/why-is-indias-time-zone-30-minutes-off/"
+ ],
+ "lines": [
+  { "text": "Why is India's time half an hour off?", "caps": "why is | *India's time | *half an hour | *off?" },
+  { "text": "Earth turns fifteen degrees every hour, so most time zones jump in whole hours.", "caps": "Earth turns | *fifteen degrees | every hour | so most | *time zones | jump in | *whole hours" },
+  { "text": "But India sets its clock by a line near Mirzapur.", "caps": "but *India | sets its *clock | by a line | near *Mirzapur" },
+  { "text": "It's at eighty two and a half degrees east: five and a half hours ahead of London's Greenwich.", "caps": "it's at | *eighty two | and a half | degrees *east | *five and a | half hours | ahead of | London's *Greenwich" },
+  { "text": "India is so wide, its two ends are about two hours apart by the sun!", "caps": "India is | so *wide | its two *ends | are about | *two hours | apart by | the *sun" },
+  { "text": "So some Assam tea gardens set clocks one hour ahead.", "caps": "so some | *Assam tea | *gardens | set clocks | *one hour | ahead" },
+  { "text": "Should India have one time zone, or two?", "caps": "should India | have *one | time zone | or *two?" }
+ ]
+}
