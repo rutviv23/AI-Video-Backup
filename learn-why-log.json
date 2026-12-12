@@ -504,6 +504,21 @@
    "date": "2026-12-11",
    "privacy": "private",
    "format": "English af_heart, 27 s, bright Lantern Tale"
+  },
+  {
+   "date": "2026-12-12",
+   "videoId": "5JtNv8QUPNw",
+   "title": "Why Is India's Time Half an Hour Off? 🕠🇮🇳 #shorts",
+   "category": "India (Saturday)",
+   "topic": "Why Indian Standard Time is +5:30 (82.5° E near Mirzapur, 15° per hour, about 2 hours of sun time east to west, Assam tea garden time)",
+   "status": "private",
+   "privacy": "private",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_India",
+    "https://www.drishtiias.com/to-the-points/paper1/2-time-zones-in-india",
+    "https://www.tribuneindia.com/news/anniversary/clock-that-governs-a-billion-lives/amp",
+    "https://scienceinsights.org/why-is-indias-time-zone-30-minutes-off/"
+   ]
   }
  ],
  "learnings": [
@@ -595,6 +610,10 @@
   {
    "date": "2026-12-11",
    "note": "Mystery Friday. Picked the Bermuda Triangle (famous, not made by us). Channel check (uploads playlist about 11:10 IST): private before today: dog nose JQkjxfPsPZg, brain freeze RTTeqKigHNg, cat purr pFUeFkDBCtM; others public. View counts not checked this run."
+  },
+  {
+   "date": "2026-12-12",
+   "note": "India Saturday. Picked why IST is +5:30 (everyday question Indians know, not made by us; kept off country maps). Channel check (YouTube Data API about 11:10 IST, views): cat flip 1413, cat stare 1277, popcorn 1249, Jaipur 1064, yawning 1051 (3 comments), astronauts 707, Moon 654, tickle 465, onion 202, skyquakes 80, Bermuda 16. No video near 50,000. Private before today: dog nose, brain freeze, cat purr. Whisper download blocked, so caption fallback used."
   }
  ],
  "rutvi_feedback": [
