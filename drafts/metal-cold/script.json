@@ -1,0 +1,48 @@
+{
+ "title": "Why Metal Feels Colder Than Wood",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.15,
+ "outro": 1.0,
+ "gap": 0.16,
+ "music": "bed",
+ "sources": [
+  "https://van.physics.illinois.edu/ask/listing/1829",
+  "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+  "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.10.html"
+ ],
+ "lines": [
+  {
+   "text": "Why does a metal spoon feel colder than a wooden one?",
+   "caps": "why does a | *metal spoon | feel *colder | than a | *wooden one?"
+  },
+  {
+   "text": "In the same room, they're the same temperature!",
+   "caps": "in the | same *room | they're the | same *temperature!"
+  },
+  {
+   "text": "Your skin feels how fast heat is leaving it.",
+   "caps": "your *skin | feels how | *fast heat | is *leaving it"
+  },
+  {
+   "text": "And metal pulls heat away hundreds of times faster than wood.",
+   "caps": "and *metal | pulls heat | away | *hundreds of | times faster | than *wood"
+  },
+  {
+   "text": "That's also why a tiled floor feels colder than a rug.",
+   "caps": "that's also | *why a | *tiled floor | feels *colder | than a *rug"
+  },
+  {
+   "text": "So an ice cube melts faster on a metal tray than on a wooden board!",
+   "caps": "so an | *ice cube | melts *faster | on a | *metal tray | than on a | *wooden board!"
+  },
+  {
+   "text": "In hot sun it flips: now metal feels hotter.",
+   "caps": "in hot *sun | it *flips | now metal | feels *hotter"
+  },
+  {
+   "text": "Cold morning: which bench do you pick, metal or wood?",
+   "caps": "cold *morning | which *bench | do you pick | *metal | or *wood?"
+  }
+ ]
+}
