@@ -1,0 +1,51 @@
+{
+ "title": "Why Does Your Voice Sound Weird in a Recording?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.1,
+ "music": "bed",
+ "sources": [
+  "https://www.scientificamerican.com/article/why-does-my-voice-sound-different/",
+  "https://kids.frontiersin.org/articles/10.3389/frym.2025.1480846"
+ ],
+ "lines": [
+  {
+   "text": "Why does your own voice sound so weird in a recording?",
+   "caps": "why does | *your own voice | sound so *weird | in a *recording?"
+  },
+  {
+   "text": "When you talk, you hear yourself in two ways.",
+   "caps": "when you *talk | you hear *yourself | in *two ways"
+  },
+  {
+   "text": "Sound goes through the air into your ears,",
+   "caps": "sound goes | through the *air | into your *ears"
+  },
+  {
+   "text": "and it also shakes through the bones of your head.",
+   "caps": "and it also | *shakes through | the *bones | of your *head"
+  },
+  {
+   "text": "That bone path makes you sound deeper to yourself.",
+   "caps": "that *bone path | makes you | sound *deeper | to *yourself"
+  },
+  {
+   "text": "A recording misses it, so you sound higher and thinner.",
+   "caps": "a *recording | *misses it | so you sound | *higher and | *thinner"
+  },
+  {
+   "text": "And that recorded voice is much closer to what everyone else hears!",
+   "caps": "and that | *recorded voice | is much *closer | to what | *everyone else | *hears!"
+  },
+  {
+   "text": "Cover your ears and say hello. Hear that boom?",
+   "caps": "*cover your ears | and say *hello | hear that *boom?"
+  },
+  {
+   "text": "So, do you like your recorded voice: yes, or no?",
+   "caps": "so do you *like | your *recorded voice | *yes | or *no?"
+  }
+ ]
+}
