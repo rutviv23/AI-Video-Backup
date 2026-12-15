@@ -549,18 +549,20 @@
    ]
   },
   {
-   "videoId": null,
+   "videoId": "OYJnfU_jR3w",
    "title": "Why Does the Moon Follow Your Car? 🌕🚗 #shorts",
    "category": "Space (Tuesday)",
    "topic": "Why the Moon seems to follow your car (parallax: near trees fast, far hills slow, Moon ~384,400 km = about 30 Earths, direction barely changes, brain sees it stay put)",
    "date": "2026-12-15",
-   "privacy": "not uploaded (YouTube 429 on 4 tries, MP4 sent to Rutvi)",
+   "privacy": "private",
    "format": "English af_heart, 26 s, bright Lantern Tale",
    "sources": [
     "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-Moon-follow-me-when-I-move-",
     "https://annex.exploratorium.edu/seeing/ideas/moon4.html",
     "https://spaceplace.nasa.gov/s/moon-distance"
-   ]
+   ],
+   "id": "OYJnfU_jR3w",
+   "status": "private"
   }
  ],
  "learnings": [
@@ -668,7 +670,7 @@
   },
   {
    "date": "2026-12-15",
-   "note": "Space Tuesday. Picked why the Moon follows your car (self-experienced everyday 'why', not made by us). Last upload before today: voice recording Short Dec 14 13:30Z. Zapier upload returned 429 four times (about 3-7 min apart), so the MP4 was sent to Rutvi instead. Whisper download blocked, caption fallback used. No view-count check this run."
+   "note": "Space Tuesday. Picked why the Moon follows your car (self-experienced everyday 'why', not made by us). Last upload before today: voice recording Short Dec 14 13:30Z. Zapier upload returned 429 four times (about 3-7 min apart), so the MP4 was sent to Rutvi instead. Whisper download blocked, caption fallback used. No view-count check this run. Retry after Rutvi said it was missing in Studio: uploaded OK as OYJnfU_jR3w (private). Tip: raw.githubusercontent main URL can serve a cached 404 right after a push; use the commit-pinned raw URL."
   }
  ],
  "rutvi_feedback": [
