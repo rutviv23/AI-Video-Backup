@@ -1,0 +1,24 @@
+{
+ "title": "Why Does the Moon Follow Your Car?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.1,
+ "music": "bed",
+ "sources": [
+  "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-Moon-follow-me-when-I-move-",
+  "https://annex.exploratorium.edu/seeing/ideas/moon4.html",
+  "https://spaceplace.nasa.gov/s/moon-distance"
+ ],
+ "lines": [
+  { "text": "Why does the Moon seem to follow your car?", "caps": "why does | the *Moon | seem to *follow | your *car?" },
+  { "text": "Look outside. Nearby trees zoom past in a blink,", "caps": "look *outside | nearby *trees | *zoom past | in a *blink" },
+  { "text": "but faraway hills slide by much more slowly.", "caps": "but faraway *hills | *slide by | much more *slowly" },
+  { "text": "And the Moon is almost four hundred thousand kilometres away!", "caps": "and the *Moon | is *almost | *four hundred | thousand *kilometres | *away!" },
+  { "text": "That's room for about thirty Earths in a row!", "caps": "that's *room | for about | *thirty Earths | in a *row!" },
+  { "text": "So even after a whole kilometre, your view of it barely changes.", "caps": "so even after | a whole *kilometre | your *view of it | *barely changes" },
+  { "text": "Your brain sees it stay put while everything rushes by, and thinks it's chasing you!", "caps": "your *brain | sees it | *stay put | while *everything | rushes by | and *thinks | it's *chasing you!" },
+  { "text": "Where did you first notice it: in a car, or on a walk?", "caps": "where did you | first *notice it | in a *car | or on a *walk?" }
+ ]
+}
