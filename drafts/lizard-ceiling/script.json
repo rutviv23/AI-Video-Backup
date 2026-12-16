@@ -1,0 +1,23 @@
+{
+ "title": "Why Don't House Lizards Fall Off the Ceiling?",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.6,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2000/06/000609005508.htm",
+  "https://www.sciencenews.org/article/gecko-toes-tap-intermolecular-bonds",
+  "https://www.scientificamerican.com/article/how-do-gecko-lizards-unst/"
+ ],
+ "lines": [
+  { "text": "Why doesn't a house lizard fall off the ceiling?", "caps": "why doesn't | a house *lizard | *fall off | the ceiling?" },
+  { "text": "It's not glue, and it's not suction.", "caps": "it's not *glue | and it's not | *suction" },
+  { "text": "Its toes are covered in millions of tiny hairs,", "caps": "its *toes | are covered in | *millions of | tiny *hairs" },
+  { "text": "and each hair splits into hundreds of even tinier tips.", "caps": "and each hair | *splits into | *hundreds of | even tinier *tips" },
+  { "text": "Scientists think those tips get so close to the wall that weak pulls between molecules add up.", "caps": "scientists *think | those tips | get so *close | to the wall | that weak *pulls | between *molecules | add *up" },
+  { "text": "To let go, the lizard just peels its toes, like tape.", "caps": "to let *go | the lizard | just *peels | its toes | like *tape" },
+  { "text": "So, a lizard on your wall. Do you stay, or run?", "caps": "so a *lizard | on your wall | do you *stay | or *run?" }
+ ]
+}
