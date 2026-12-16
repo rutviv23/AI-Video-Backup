@@ -1,0 +1,22 @@
+{
+ "title": "This Lizard Is Upside Down Without Glue",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.1,
+ "outro": 0.15,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2000/06/000609005508.htm",
+  "https://www.sciencenews.org/article/gecko-toes-tap-intermolecular-bonds",
+  "https://www.scientificamerican.com/article/how-do-gecko-lizards-unst/"
+ ],
+ "lines": [
+  { "text": "This lizard is upside down, and it isn't using glue!", "caps": "this *lizard is | upside *down | and it isn't | using *glue" },
+  { "text": "Its toes have millions of tiny hairs,", "caps": "its *toes have | *millions of | tiny *hairs" },
+  { "text": "and each one splits into hundreds of even tinier tips.", "caps": "and each one | *splits into | *hundreds of | even tinier *tips" },
+  { "text": "Scientists think they get so close that weak pulls between molecules add up.", "caps": "scientists *think | they get | so *close | that weak *pulls | between *molecules | add *up" },
+  { "text": "To let go, it just peels its toes like tape,", "caps": "to let *go | it just *peels | its toes | like *tape" },
+  { "text": "then sticks again. And that's how, right now,", "caps": "then *sticks | again | and that's *how | right *now" }
+ ]
+}
