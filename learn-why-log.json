@@ -566,18 +566,20 @@
   },
   {
    "videoId": null,
-   "title": "Why Don't House Lizards Fall Off the Ceiling? 🦎 #shorts",
+   "title": "This Lizard Is Upside Down Without Glue 🦎 #shorts",
    "category": "Animals (Wednesday)",
    "topic": "Why house lizards don't fall off the ceiling (not glue or suction, millions of toe hairs split into tips, van der Waals pulls, peel like tape)",
    "date": "2026-12-16",
    "privacy": "not uploaded",
-   "status": "NOT UPLOADED: YouTube HTTP 429 then throttled; MP4 sent to Rutvi",
-   "format": "English af_heart, 25 s, bright Lantern Tale",
+   "status": "NOT UPLOADED YET: remade in the new format at Rutvi's request; upload throttled, retry scheduled",
+   "format": "English af_heart, 19 s, new short format (moving opening, no end card, loop)",
    "sources": [
     "https://www.sciencedaily.com/releases/2000/06/000609005508.htm",
     "https://www.sciencenews.org/article/gecko-toes-tap-intermolecular-bonds",
     "https://www.scientificamerican.com/article/how-do-gecko-lizards-unst/"
-   ]
+   ],
+   "format_version": "short-v2",
+   "upload_url": "https://raw.githubusercontent.com/rutviv23/AI-Video-Backup/73156b80be9e10f9de4914c113ef69faedc0f266/videos/lizard-v2.mp4"
   }
  ],
  "learnings": [
