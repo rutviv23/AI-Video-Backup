@@ -582,13 +582,13 @@
    "id": "OQ_RwDBR88U"
   },
   {
-   "videoId": null,
+   "videoId": "vZUWlo5cFsM",
    "title": "Your Brain Plays Songs With No Speaker 🎵🧠 #shorts",
    "category": "Psychology (Thursday)",
    "topic": "Earworms: why a song gets stuck in your head (most people weekly; faster simple tunes with odd jumps; memory replay; gum or whole song may help)",
    "date": "2026-12-17",
-   "privacy": "not uploaded",
-   "status": "upload throttled (429) 4 times; MP4 sent to Rutvi to upload manually, draft in drafts/earworm",
+   "privacy": "private",
+   "status": "uploaded private on retry after 4 throttled attempts, awaiting Rutvi to publish",
    "format": "English af_heart, 18 s, bright Lantern Tale, no end card",
    "format_version": "short-v2",
    "sources": [
@@ -596,7 +596,9 @@
     "https://www.apa.org/news/press/releases/2016/11/earworms",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8641138",
     "https://sciencedaily.com/releases/2015/04/150428082010.htm"
-   ]
+   ],
+   "id": "vZUWlo5cFsM",
+   "url": "https://www.youtube.com/watch?v=vZUWlo5cFsM"
   }
  ],
  "learnings": [
