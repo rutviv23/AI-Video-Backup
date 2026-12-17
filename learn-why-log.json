@@ -580,6 +580,23 @@
    ],
    "format_version": "short-v2",
    "id": "OQ_RwDBR88U"
+  },
+  {
+   "videoId": null,
+   "title": "Your Brain Plays Songs With No Speaker 🎵🧠 #shorts",
+   "category": "Psychology (Thursday)",
+   "topic": "Earworms: why a song gets stuck in your head (most people weekly; faster simple tunes with odd jumps; memory replay; gum or whole song may help)",
+   "date": "2026-12-17",
+   "privacy": "not uploaded",
+   "status": "upload throttled (429) 4 times; MP4 sent to Rutvi to upload manually, draft in drafts/earworm",
+   "format": "English af_heart, 18 s, bright Lantern Tale, no end card",
+   "format_version": "short-v2",
+   "sources": [
+    "https://health.clevelandclinic.org/songs-get-stuck-head",
+    "https://www.apa.org/news/press/releases/2016/11/earworms",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8641138",
+    "https://sciencedaily.com/releases/2015/04/150428082010.htm"
+   ]
   }
  ],
  "learnings": [
@@ -688,6 +705,10 @@
   {
    "date": "2026-12-15",
    "note": "Space Tuesday. Picked why the Moon follows your car (self-experienced everyday 'why', not made by us). Last upload before today: voice recording Short Dec 14 13:30Z. Zapier upload returned 429 four times (about 3-7 min apart), so the MP4 was sent to Rutvi instead. Whisper download blocked, caption fallback used. No view-count check this run. Retry after Rutvi said it was missing in Studio: uploaded OK as OYJnfU_jR3w (private). Tip: raw.githubusercontent main URL can serve a cached 404 right after a push; use the commit-pinned raw URL."
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Psychology Thursday. Picked earworms (everyday, worldwide; not made by us). Channel check (YouTube Data API about 11:30 IST, views): cat flip 1414, yawning 1345, cat stare 1283, popcorn 1250, Moon-follows 1198, voice 1145, IST 1087, lizard 1073 (under 1 day, first short-v2), metal 1004. No video near 50,000. Private: dog nose JQkjxfPsPZg, brain freeze RTTeqKigHNg, cat purr pFUeFkDBCtM. Upload throttled. Whisper download blocked, caption fallback used."
   }
  ],
  "rutvi_feedback": [
