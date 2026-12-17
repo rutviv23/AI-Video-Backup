@@ -1,0 +1,41 @@
+{
+ "title": "Your Brain Plays Songs Without a Speaker",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.1,
+ "outro": 0.3,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://health.clevelandclinic.org/songs-get-stuck-head",
+  "https://www.apa.org/news/press/releases/2016/11/earworms",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8641138",
+  "https://sciencedaily.com/releases/2015/04/150428082010.htm"
+ ],
+ "lines": [
+  {
+   "text": "Your brain can play a song with no speaker at all!",
+   "caps": "your *brain | can play | a *song | with no *speaker | at *all"
+  },
+  {
+   "text": "It's called an earworm, and most people get one every week.",
+   "caps": "it's called | an *earworm | and *most | people get one | every *week"
+  },
+  {
+   "text": "Faster, simple tunes with odd little jumps tend to stick.",
+   "caps": "*faster | simple *tunes | with odd | little *jumps | tend to *stick"
+  },
+  {
+   "text": "Your memory seems to replay the catchy bit, again and again.",
+   "caps": "your *memory | seems to *replay | the *catchy bit | *again | and again"
+  },
+  {
+   "text": "Chewing gum, or hearing the whole song, may help.",
+   "caps": "chewing *gum | or hearing | the *whole song | may *help"
+  },
+  {
+   "text": "Because even in total silence,",
+   "caps": "because even | in total *silence"
+  }
+ ]
+}
