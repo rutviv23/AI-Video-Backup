@@ -99,5 +99,14 @@ export function buildShots() {
         pill('THE MYSTERY', 540, 230, 78, PUR, '#fff', pop(lt, 0.05)); pill('OF YOUR BABY BRAIN', 540, 1210, 52, YEL, '#222', pop(lt, 0.6)); } });
     cue(st, 'whoosh'); cue(st + 0.3, 'pop', { gain: 0.4 }); cue(st + 0.55, 'pop', { gain: 0.4 }); cue(st + 0.8, 'pop', { gain: 0.4 }); }
 
+  // 6 follow ending
+  { const st = cut(6);
+    add({ id: 'S07', at: st, cam: [540, 800], zoom: 0.1, note: 'happy baby, follow pill, hearts',
+      draw(lt, d, t) { lin('#ffe066', '#ff9ecd'); dots(t, '#ffffff');
+        for (let i = 0; i < 5; i++) { const k = ((lt * 0.7 + i / 5) % 1); ctx.save(); ctx.globalAlpha = 1 - k; heart(200 + i * 170, 1000 - k * 520, 34, RED); ctx.restore(); }
+        baby(540, 960 + bob(lt, 18, 5), 1.5, lt);
+        pill('FOLLOW LEARN WHY!', 540, 260, 70, RED, '#fff', pop(lt, 0.05)); pill('NEW FACT EVERY DAY', 540, 1190, 50, PUR, '#fff', pop(lt, 0.6)); } });
+    cue(st, 'whoosh'); cue(st + 0.1, 'pop', { gain: 0.5 }); cue(st + 0.7, 'pop', { gain: 0.4 }); }
+
   return { shots: S, cues: CUES };
 }
