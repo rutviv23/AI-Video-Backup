@@ -601,13 +601,13 @@
    "url": "https://www.youtube.com/watch?v=vZUWlo5cFsM"
   },
   {
-   "videoId": null,
+   "videoId": "UZzkTUnwNPU",
    "title": "You Can't Remember Being a Baby 👶🧠 #shorts",
    "category": "Mystery (Friday)",
    "topic": "Why we can't remember being a baby (infantile amnesia; Yale 2025 fMRI of 26 infants 4 months-2 years: hippocampus encodes memories; why adults can't reach them unsolved; some suspect memories persist but are inaccessible)",
    "date": "2026-12-18",
-   "privacy": "not uploaded",
-   "status": "YouTube upload returned 429 four times (about 3 min apart); MP4 sent to Rutvi with SendUserFile for manual upload as Private",
+   "privacy": "private",
+   "status": "uploaded private on retry, awaiting Rutvi to publish",
    "format": "English af_heart, 19 s, new short format (moving opening, no end card, loop)",
    "format_version": "short-v2",
    "sources": [
@@ -615,23 +615,27 @@
     "https://www.scientificamerican.com/article/why-can-t-you-remember-being-a-baby/",
     "https://pubmed.ncbi.nlm.nih.gov/40112047/"
    ],
-   "draft": "drafts/brain-baby"
+   "draft": "drafts/brain-baby",
+   "id": "UZzkTUnwNPU",
+   "url": "https://www.youtube.com/watch?v=UZzkTUnwNPU"
   },
   {
-   "videoId": null,
+   "videoId": "g8C8sigrstM",
    "title": "Why Do We Forget Our Dreams So Quickly? 🧠💭 #shorts",
    "category": "Psychology (requested by Rutvi, script supplied)",
    "topic": "Why we forget dreams (not always stored as lasting memories; new thoughts push them away; REM MCH-neuron forgetting shown in mice only, not settled for humans)",
    "date": "2026-12-18",
-   "privacy": "not uploaded",
-   "status": "YouTube upload throttled twice; MP4 sent to Rutvi in chat for manual upload as Private",
+   "privacy": "private",
+   "status": "uploaded private on retry, awaiting Rutvi to publish",
    "format": "English af_heart, 23 s, 7 shots, night-to-dawn palette, spoken follow line at the end (Rutvi's script)",
    "sources": [
     "https://www.nih.gov/news-events/nih-research-matters/rem-sleep-may-help-brain-forget",
     "https://pubmed.ncbi.nlm.nih.gov/31604241/",
     "https://www.ninds.nih.gov/News-Events/News-and-Press-Releases/Press-Releases/brain-may-actively-forget-during-dream-sleep"
    ],
-   "draft": "drafts/dreams"
+   "draft": "drafts/dreams",
+   "id": "g8C8sigrstM",
+   "url": "https://www.youtube.com/watch?v=g8C8sigrstM"
   }
  ],
  "learnings": [
