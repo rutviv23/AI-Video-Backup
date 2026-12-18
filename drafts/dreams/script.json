@@ -1,0 +1,23 @@
+{
+  "title": "Why Do We Forget Our Dreams",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.2,
+  "outro": 0.8,
+  "gap": 0.25,
+  "music": "bed",
+  "sources": [
+    "NIH Research Matters, 'REM sleep may help the brain forget' (mouse study: MCH neurons active in REM sleep help forget; dream link is a hypothesis, not tested in humans)",
+    "PubMed 31604241, Izawa et al., Science 2019, 'REM sleep-active MCH neurons are involved in forgetting hippocampus-dependent memories' (mice)",
+    "NINDS, 'The brain may actively forget during dream sleep' (explanation not settled)"
+  ],
+  "lines": [
+    { "text": "Ever had an amazing dream, but forgotten it minutes after waking up?", "caps": "an *amazing dream | but *forgotten | minutes after | *waking up", "gap": 0.2 },
+    { "text": "Here's why!", "caps": "*here's why", "gap": 0.45 },
+    { "text": "While you sleep, your brain creates dream experiences,", "caps": "while you *sleep | *your brain | creates dream | *experiences", "gap": 0.1 },
+    { "text": "but they aren't always stored as lasting memories.", "caps": "but they aren't | always *stored as | *lasting memories" },
+    { "text": "The moment you wake up, new thoughts and distractions can quickly push them away.", "caps": "the moment | you *wake up | new *thoughts | and *distractions | quickly *push | them away" },
+    { "text": "That's why a dream can feel so real at night, and disappear by morning!", "caps": "that's why a dream | can feel *so real | at night | and *disappear | by *morning" },
+    { "text": "Follow Learn Why for more fascinating facts!", "caps": "*follow | learn why | for more | *fascinating facts" }
+  ]
+}
