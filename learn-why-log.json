@@ -599,6 +599,23 @@
    ],
    "id": "vZUWlo5cFsM",
    "url": "https://www.youtube.com/watch?v=vZUWlo5cFsM"
+  },
+  {
+   "videoId": null,
+   "title": "You Can't Remember Being a Baby 👶🧠 #shorts",
+   "category": "Mystery (Friday)",
+   "topic": "Why we can't remember being a baby (infantile amnesia; Yale 2025 fMRI of 26 infants 4 months-2 years: hippocampus encodes memories; why adults can't reach them unsolved; some suspect memories persist but are inaccessible)",
+   "date": "2026-12-18",
+   "privacy": "not uploaded",
+   "status": "YouTube upload returned 429 four times (about 3 min apart); MP4 sent to Rutvi with SendUserFile for manual upload as Private",
+   "format": "English af_heart, 19 s, new short format (moving opening, no end card, loop)",
+   "format_version": "short-v2",
+   "sources": [
+    "https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues",
+    "https://www.scientificamerican.com/article/why-can-t-you-remember-being-a-baby/",
+    "https://pubmed.ncbi.nlm.nih.gov/40112047/"
+   ],
+   "draft": "drafts/brain-baby"
   }
  ],
  "learnings": [
