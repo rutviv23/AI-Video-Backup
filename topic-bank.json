@@ -126,5 +126,57 @@
    "Why curd (dahi) sets overnight in a warm kitchen (bacteria turn milk sugar into acid)",
    "Why a mobile phone battery heats up while charging (resistance, safe explanation only)"
   ]
+ },
+ "gpt_queue": {
+  "added": "2026-12-18",
+  "note": "Topic list from Rutvi (GPT suggestions), approved to use. Daily run: pick the first unused topic that fits today's weekday category; keep hooks surprising and statements true per 2+ sources. Hypotheticals (Earth stops) must be framed as hypothetical. Skip any topic already in learn-why-log.json.",
+  "topics": [
+   {
+    "topic": "Why do we forget dreams?",
+    "fits": "Thu Psychology / Mon Body",
+    "hook": "Your brain makes dreams disappear!"
+   },
+   {
+    "topic": "Why do we get hiccups?",
+    "fits": "Mon Human Body",
+    "hook": "Your body suddenly starts hiccupping, and nobody fully knows why."
+   },
+   {
+    "topic": "Why is space silent?",
+    "fits": "Tue Space",
+    "hook": "Even the biggest explosion in space makes no sound!"
+   },
+   {
+    "topic": "Why do we get goosebumps?",
+    "fits": "Mon Human Body",
+    "hook": "Your skin suddenly becomes bumpy, and it's a leftover from our ancestors."
+   },
+   {
+    "topic": "What happens in the deepest ocean?",
+    "fits": "Fri Mystery / Sun Random",
+    "hook": "There is a place in the ocean where sunlight never reaches."
+   },
+   {
+    "topic": "Why do flamingos turn pink?",
+    "fits": "Wed Animals",
+    "hook": "Flamingos aren't born pink!"
+   },
+   {
+    "topic": "What happens if Earth stops spinning? (hypothetical)",
+    "fits": "Tue Space",
+    "hook": "Imagine Earth suddenly stopped rotating."
+   },
+   {
+    "topic": "Why do airplane windows have a tiny hole? (English version; Hindi one already made Nov 22)",
+    "fits": "Sun Random",
+    "hook": "Have you noticed this tiny hole in the airplane window?"
+   }
+  ],
+  "already_made_skip": [
+   "cats land on feet",
+   "tickle yourself",
+   "voice in recordings",
+   "astronauts float"
+  ]
  }
 }
