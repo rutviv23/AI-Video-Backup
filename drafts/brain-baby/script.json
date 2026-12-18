@@ -1,0 +1,22 @@
+{
+  "title": "Why You Can't Remember Being a Baby",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.2,
+  "outro": 0.8,
+  "gap": 0.25,
+  "music": "bed",
+  "sources": [
+    "Yale News, 'Why don't we remember being a baby? New study provides clues' (Mar 2025; fMRI of 26 awake infants aged 4 months to 2 years; hippocampus activity predicted later recognition; adults can't recall specific events from the first years; researchers suspect memories persist but can't be accessed)",
+    "Scientific American, 'Why Can't You Remember Being a Baby?' (infantile amnesia; explanation still not settled; fast new-neuron growth in the young hippocampus and an immature prefrontal cortex are proposed ideas)",
+    "Science 2025, Yates et al., 'Hippocampal encoding of memories in human infants' (PubMed 40112047)"
+  ],
+  "lines": [
+    { "text": "Your baby brain was making memories, but you can't get them back!", "caps": "your *baby brain | was making *memories | but you can't | get them *back", "gap": 0.2 },
+    { "text": "Scientists scanned babies' brains as they looked at pictures.", "caps": "scientists *scanned | babies' *brains | as they looked | at *pictures" },
+    { "text": "The memory area, the hippocampus, lit up.", "caps": "the memory area | the *hippocampus | *lit up" },
+    { "text": "So memories were being made, but where do they go?", "caps": "so *memories | were being *made | but where | do they *go" },
+    { "text": "Some scientists suspect they're still in there, just hard to reach.", "caps": "some scientists *suspect | they're *still in there | just *hard | to reach" },
+    { "text": "That's the mystery of your baby brain.", "caps": "that's the *mystery | of your | *baby brain", "gap": 0.1 }
+  ]
+}
