@@ -1,0 +1,22 @@
+{
+ "title": "Why Indian Food Wasn't Always Spicy",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Yale Global, 'Chili: Small Fruit Sets Global Palettes on Fire' (chilies came from the Americas; India is the largest consumer and exporter today)",
+  "Alimentarium, 'Globetrotting chilli peppers' (Portuguese traders brought chilli from the Americas to India; before that southern Indian cooks used black pepper and long pepper)"
+ ],
+ "lines": [
+  {"text": "Indian food had no chili in it until about five hundred years ago!", "caps": "indian food had | no *chili in it | until about | five hundred *years ago", "gap": 0.2},
+  {"text": "Chili peppers come from the Americas, not India.", "caps": "chili peppers | come from the *americas | not *india"},
+  {"text": "Portuguese traders carried them over by ship.", "caps": "*portuguese traders | carried them | over by *ship"},
+  {"text": "Before that, cooks used black pepper for the heat.", "caps": "before that | cooks used | *black pepper | for the *heat"},
+  {"text": "Everyone loved chili so much, it spread everywhere.", "caps": "everyone *loved chili | so much | it spread *everywhere"},
+  {"text": "Today, India is the world's biggest chili exporter!", "caps": "today *india | is the world's | *biggest | chili exporter", "gap": 0.1},
+  {"text": "Follow Learn Why for more amazing facts!", "caps": "*follow | learn *why | for more | *amazing facts", "gap": 0.2}
+ ]
+}
