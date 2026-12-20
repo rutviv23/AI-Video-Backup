@@ -1,0 +1,47 @@
+{
+ "title": "Why Do Airplane Windows Have a Tiny Hole",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Mental Floss, 'Why airplane windows have tiny holes' (three acrylic panes; hole in the middle pane; equalizes pressure so the outer pane carries the load; prevents fogging between panes)",
+  "GlobalAir, 'Why do airplane windows have tiny holes?' (three layers; breather/bleed hole in the middle pane regulates pressure between cabin and the outer pane; lets moisture escape to avoid fogging)",
+  "Also searched: Gizmodo, Afar, Fox News, KLM blog (same explanation)"
+ ],
+ "lines": [
+  {
+   "text": "That tiny hole in an airplane window is there on purpose!",
+   "caps": "that *tiny hole | in an *airplane window | is there | on *purpose",
+   "gap": 0.2
+  },
+  {
+   "text": "Each window is really three layers of plastic.",
+   "caps": "each window is | really *three layers | of *plastic"
+  },
+  {
+   "text": "The hole is drilled in the middle layer.",
+   "caps": "the hole is | *drilled | in the *middle layer"
+  },
+  {
+   "text": "It lets cabin air fill the gap, so the outer layer takes the pressure.",
+   "caps": "it lets *cabin air | fill the *gap | so the *outer layer | takes the *pressure"
+  },
+  {
+   "text": "It also stops the window fogging up.",
+   "caps": "it also *stops | the window | *fogging up"
+  },
+  {
+   "text": "A tiny hole that keeps your window strong and clear!",
+   "caps": "a *tiny hole | that keeps your | window *strong | and *clear",
+   "gap": 0.1
+  },
+  {
+   "text": "Follow Learn Why for more amazing facts!",
+   "caps": "*follow | learn *why | for more | *amazing facts",
+   "gap": 0.2
+  }
+ ]
+}
