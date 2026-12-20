@@ -652,6 +652,24 @@
    "videoId": "zvEI22ojVxI",
    "url": "https://www.youtube.com/watch?v=zvEI22ojVxI",
    "status": "uploaded private on retry, awaiting Rutvi to publish"
+  },
+  {
+   "id": "OBq8Rtp_kyw",
+   "videoId": "OBq8Rtp_kyw",
+   "title": "Why Do Airplane Windows Have a Tiny Hole? ✈️🪟 #shorts",
+   "category": "Random (Sunday: everyday life/technology)",
+   "topic": "Airplane window breather hole (three plastic layers, hole in middle layer, equalizes pressure so outer layer takes the load, prevents fogging; from gpt_queue)",
+   "date": "2026-12-20",
+   "privacy": "private",
+   "status": "uploaded private, awaiting Rutvi to publish",
+   "format": "English af_heart, 20 s, bright Lantern Tale, follow-line ending",
+   "format_version": "short-v2",
+   "sources": [
+    "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
+    "https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes?id=11063"
+   ],
+   "draft": "drafts/plane-hole",
+   "url": "https://www.youtube.com/watch?v=OBq8Rtp_kyw"
   }
  ],
  "learnings": [
