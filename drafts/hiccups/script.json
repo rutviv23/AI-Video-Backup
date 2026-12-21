@@ -1,0 +1,49 @@
+{
+ "title": "Why Do We Get Hiccups",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Cleveland Clinic, Hiccups (diaphragm contracts suddenly, glottis snaps shut, that closure makes the 'hic')",
+  "Smithsonian Magazine, The Curious Case of Charles Osborne Who Hiccupped for 68 Years Straight (1922-1990)",
+  "Discover Magazine, What Is the Purpose of Hiccuping? (babies hiccup before birth; purpose still uncertain; one theory is a leftover from our distant ancestors)"
+ ],
+ "lines": [
+  {
+   "text": "One man hiccupped for sixty-eight years straight!",
+   "caps": "one man *hiccupped | for sixty-eight | *years straight",
+   "gap": 0.2
+  },
+  {
+   "text": "That's an estimated four hundred thirty million hiccups!",
+   "caps": "an *estimated | four hundred | thirty *million | *hiccups"
+  },
+  {
+   "text": "A hiccup starts when your diaphragm suddenly jerks down.",
+   "caps": "a hiccup *starts | when your *diaphragm | suddenly *jerks down"
+  },
+  {
+   "text": "Then your vocal cords snap shut, and that makes the hic!",
+   "caps": "then your *vocal cords | snap *shut | and that makes | the *hic"
+  },
+  {
+   "text": "Babies even hiccup before they are born.",
+   "caps": "*babies | even *hiccup | before they | are *born"
+  },
+  {
+   "text": "One idea is that it's a leftover from our distant ancestors.",
+   "caps": "one *idea | a *leftover | from our | distant *ancestors"
+  },
+  {
+   "text": "Scientists still aren't sure why we do it!",
+   "caps": "*scientists | still aren't *sure | why we *do it"
+  },
+  {
+   "text": "Follow Learn Why for more amazing facts!",
+   "caps": "*follow | learn *why | for more | *amazing facts"
+  }
+ ]
+}
