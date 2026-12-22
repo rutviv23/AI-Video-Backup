@@ -679,6 +679,22 @@
    "date": "2026-12-21",
    "privacy": "private",
    "format_version": "short-v2"
+  },
+  {
+   "id": null,
+   "title": "Why Is Space Silent? 🚀🔇 #shorts",
+   "category": "Space (Tuesday)",
+   "topic": "Why space is silent (sound needs a medium; space mostly vacuum; thin gas can carry waves too deep to hear; Perseus black hole waves raised 57 octaves); from gpt_queue",
+   "date": "2026-12-22",
+   "privacy": "NOT UPLOADED",
+   "status": "YouTube upload throttled (HTTP 429 x5, ~3 min apart); MP4 sent to Rutvi via SendUserFile; draft drafts/space-silent",
+   "format": "English af_heart, 22.5 s, bright Lantern Tale, loop ending",
+   "format_version": "short-v3",
+   "sources": [
+    "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-through-space",
+    "https://chandra.si.edu/sound/perseus.html"
+   ],
+   "draft": "drafts/space-silent"
   }
  ],
  "learnings": [
