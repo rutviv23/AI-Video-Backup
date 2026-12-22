@@ -1,0 +1,21 @@
+{
+ "title": "Why Is Space Silent",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Smithsonian National Air and Space Museum, How does sound travel through space (sound needs a medium; space is mostly vacuum; thin gas clouds can carry very low-frequency waves humans cannot hear)",
+  "NASA Chandra X-ray Observatory, A Universe of Sound: Perseus cluster (black hole pressure waves about 57 octaves below middle C, scaled up 57 and 58 octaves to be audible)"
+ ],
+ "lines": [
+  { "text": "Nothing at all, even from the biggest explosion in space!", "caps": "*nothing at all | even from the | *biggest explosion | in *space", "gap": 0.2 },
+  { "text": "Sound needs air or water to travel through.", "caps": "*sound needs | air or *water | to *travel through" },
+  { "text": "But space is mostly empty, so there's nothing to carry it.", "caps": "but space is | mostly *empty | so there's *nothing | to carry it" },
+  { "text": "Thin gas clouds can carry waves, but far too deep for your ears.", "caps": "thin *gas clouds | can carry *waves | but far too *deep | for your *ears" },
+  { "text": "Scientists raised a black hole's gas ripples fifty-seven octaves so we could listen.", "caps": "scientists *raised | a *black hole's | gas ripples | *fifty-seven octaves | so we could *listen" },
+  { "text": "So when a star blows up out there, you hear", "caps": "so when a *star | blows up *out there | you *hear" }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "duration": 22.489,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Nothing at all, even from the biggest explosion in space!",
+   "start": 0.2,
+   "end": 3.64
+  },
+  {
+   "i": 1,
+   "text": "Sound needs air or water to travel through.",
+   "start": 3.84,
+   "end": 6.38
+  },
+  {
+   "i": 2,
+   "text": "But space is mostly empty, so there's nothing to carry it.",
+   "start": 6.63,
+   "end": 9.795
+  },
+  {
+   "i": 3,
+   "text": "Thin gas clouds can carry waves, but far too deep for your ears.",
+   "start": 10.045,
+   "end": 13.765
+  },
+  {
+   "i": 4,
+   "text": "Scientists raised a black hole's gas ripples fifty-seven octaves so we could listen.",
+   "start": 14.015,
+   "end": 19.224
+  },
+  {
+   "i": 5,
+   "text": "So when a star blows up out there, you hear",
+   "start": 19.474,
+   "end": 21.439
+  }
+ ]
+}
