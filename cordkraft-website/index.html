@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cordkraft Design Studio</title>
+<meta name="claude:search" content="Portfolio website for Cordkraft Design Studio, an architecture, interior and furniture practice in Ahmedabad. Visitors browse project photos, read about the studio and write an enquiry to send on Instagram. Dark oxblood and taupe look with stepped marble-edge shapes. Also: studio site, interior design portfolio, landing page.">
+<meta name="description" content="Cordkraft Design Studio is a multidisciplinary architecture, interior and furniture design firm in Ahmedabad.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--ox:#351316;--deep:#210b0d;--taupe:#b9a58f;--pale:#f0e4d6;--red:#e2492a;--ink:#26100f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ox);color:var(--pale);font:400 17px/1.55 Jost,Futura,"Century Gothic",sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2{font-weight:500;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,52px)}
+h2{font-size:clamp(32px,4vw,46px)}
+h3{font-size:24px;font-weight:500;line-height:1.2}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(56px,8vw,112px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;background:var(--red);color:#1d0807;font:500 17px Jost,Futura,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#f0603f}
+.line{background:none;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.line:hover{background:var(--ink);color:var(--pale)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(760px,94vh)}
+.say{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:28px max(16px,4vw) 48px max(16px,4vw,calc((100vw - 1240px)/2 + 4vw))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top img{width:auto;height:84px;object-fit:contain}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.say p{max-width:40ch;margin:22px 0 30px;font-size:19px;color:#dccbb9}
+.step{clip-path:polygon(0 0,100% 0,100% 100%,21% 100%,21% 91%,14% 91%,14% 82%,7% 82%,7% 73%,0 73%)}
+.step img{min-height:420px}
+
+.work{background:var(--deep)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:40px}
+.head p{max-width:56ch;color:#dccbb9}
+.pics{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.pics img{aspect-ratio:4/5;height:auto}
+.pics figure{grid-column:span 4}
+.pics figcaption{padding-top:10px;font-size:15px;color:#cdb9a5}
+.pics .off{margin-top:56px}
+
+.more{background:var(--taupe);color:var(--ink)}
+.more .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,5vw,80px);align-items:start}
+.more figure img{height:auto;aspect-ratio:1/1;margin-top:36px}
+.more figcaption{font-size:15px;padding-top:10px}
+.more li{padding:26px 0;border-top:1px solid #26100f66}
+.more li:last-child{border-bottom:1px solid #26100f66}
+.more ul{list-style:none;padding:0}
+.more h3{font-size:30px}
+.more li p{max-width:54ch;margin:8px 0}
+.more li a{display:inline-flex;align-items:center;min-height:44px}
+
+.studio .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.studio .g>img{aspect-ratio:1/1;clip-path:polygon(0 0,79% 0,79% 9%,86% 9%,86% 18%,93% 18%,93% 27%,100% 27%,100% 100%,0 100%)}
+.studio p{max-width:54ch;margin-top:20px;color:#dccbb9}
+.who{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:32px}
+.who a{display:inline-flex;align-items:center;min-height:44px}
+
+.ask{background:var(--red);color:#1d0807}
+.ask .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px)}
+.ask p{max-width:44ch;margin-top:18px}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+label{display:grid;gap:6px;font-weight:500}
+.all{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:0;border-radius:0;background:var(--pale);color:var(--ink);font:400 17px Jost,Futura,sans-serif;color-scheme:light}
+textarea{min-height:110px;resize:vertical}
+.ask :focus-visible{outline-color:#1d0807}
+.ask .btn{background:#1d0807;color:var(--pale)}
+.ask .btn:hover{background:var(--ox)}
+.ask .line{background:none;color:#1d0807}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+#said{min-height:1.6em;margin:0}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-block:40px}
+footer img{width:auto;height:96px}
+@media(max-width:820px){
+.hero,.head,.more .g,.studio .g,.ask .g{grid-template-columns:minmax(0,1fr)}
+.hero{min-height:0}.say{padding-bottom:36px;gap:36px}
+.step img{min-height:0;aspect-ratio:1/1;height:auto}
+.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pics figure{grid-column:auto}.pics .off{margin-top:0}
+.pics figure:first-child{grid-column:1/-1}.pics figure:first-child img{aspect-ratio:1/1}
+}
+@media(max-width:460px){.top img{height:68px}nav{gap:0 16px}form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<header class="hero">
+ <div class="say">
+  <div class="top"><img src="img/logo.png" alt="CDS, Cordkraft Design Studio">
+   <nav aria-label="Main"><a href="#work">Work</a><a href="#studio">Studio</a><a href="#contact">Contact</a></nav></div>
+  <div><h1>Architecture, interiors and furniture, drawn as one room</h1>
+  <p>Cordkraft Design Studio is a young multidisciplinary design firm in Ahmedabad.</p>
+  <a class="btn" href="#contact">Discuss a project</a></div>
+ </div>
+ <div class="step"><img src="img/lounge.jpg" alt="Lounge with a taupe chaise sofa facing a stepped red marble bar and a carved metal-toned cabinet"></div>
+</header>
+
+<main>
+<section class="work band" id="work"><div class="w">
+ <div class="head"><h2>Room in the Attic</h2>
+ <p>A low-lit lounge in taupe and deep red. A stepped marble bar anchors one wall, a relief-fronted cabinet stands above it, and a dark domed light hangs over the seating.</p></div>
+ <div class="pics">
+  <figure><img src="img/pendant.jpg" alt="Domed pendant above marble tables, a sectional sofa and a red geometric painting"><figcaption>Seating, under the domed pendant</figcaption></figure>
+  <figure class="off"><img src="img/console.jpg" alt="Relief-panelled cabinet beside a red-veined marble counter with dried flowers"><figcaption>Relief cabinet and marble bar</figcaption></figure>
+  <figure><img src="img/living.jpg" alt="Living area with sheer curtains, a wide dark ceiling light and marble coffee tables"><figcaption>Coffee tables in marble and timber</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="more band"><div class="w g">
+ <div><h2>More from the studio</h2>
+ <figure><img src="img/shelves.jpg" alt="Curved grey sofas in front of dark timber shelving and a slatted timber screen"><figcaption>Timber shelving and slatted screen</figcaption></figure></div>
+ <ul>
+  <li><h3>SKY</h3><p>A temporary site office in Ahmedabad of about 1,400 sq ft, worked in teak and hammered brass, with cane-woven chairs in the waiting area.</p><a href="https://www.indiadesignworld.com/a-temporary-site-office-in-ahmedabad-showcases-meaningful-design/">Read it in India Design World</a></li>
+  <li><h3>LAAD-5</h3><p>A monochrome space in Ahmedabad, centred on a handcrafted ceiling mural.</p></li>
+  <li><h3>A residence inspired by nature</h3><p>Sculptural pieces take the place of indoor planting, among them a cactus sculpture produced in-house.</p><a href="https://thearchitectsdiary.com/?p=131002">Read it in The Architects Diary</a></li>
+ </ul>
+</div></section>
+
+<section class="studio band" id="studio"><div class="w g">
+ <img src="img/sofa.jpg" alt="Suede sectional sofa with a built-in timber side table">
+ <div><h2>The building, the room and the chair</h2>
+ <p>Cordkraft works across architecture, interior design and furniture. The same studio can plan a space, finish it and design the pieces that sit inside it.</p>
+ <div class="who">
+  <div><h3>Ratnam Shah</h3>Co-founder<br><a href="https://www.instagram.com/ratnam_98/">@ratnam_98</a></div>
+  <div><h3>Dhaval Sardhara</h3>Co-founder<br><a href="https://www.instagram.com/dhaval2398/">@dhaval2398</a></div>
+ </div></div>
+</div></section>
+
+<section class="ask band" id="contact"><div class="w g">
+ <div><h2>Tell us about your space</h2>
+ <p>Fill in what you know, copy the message, and send it to the studio on Instagram.</p>
+ <p><a href="https://www.instagram.com/cordkraft.designs/">@cordkraft.designs</a><br>Ahmedabad, Gujarat</p></div>
+ <form id="f">
+  <label for="name">Your name<input id="name" autocomplete="name" required></label>
+  <label for="kind">What you need<select id="kind"><option>Interior design</option><option>Architecture</option><option>Furniture</option><option>More than one</option></select></label>
+  <label for="place">Location<input id="place" placeholder="Area and city"></label>
+  <label for="size">Approximate size<input id="size" placeholder="For example, 1,800 sq ft"></label>
+  <label for="note" class="all">About the project<textarea id="note"></textarea></label>
+  <div class="acts all"><button class="btn">Copy message</button><a class="btn line" href="https://ig.me/m/cordkraft.designs">Open Instagram chat</a></div>
+  <p id="said" class="all" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="w"><img src="img/logo.png" alt=""><span>Cordkraft Design Studio, Ahmedabad</span><a href="https://www.instagram.com/cordkraft.designs/">Instagram</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+$('f').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const rows=[['Location','place'],['Size','size'],['Project','note']].filter(r=>$(r[1]).value.trim()).map(r=>r[0]+': '+$(r[1]).value.trim());
+ const m=['Hello Cordkraft, I am '+$('name').value.trim()+'.','Looking for: '+$('kind').value,...rows].join('\n');
+ try{await navigator.clipboard.writeText(m);$('said').textContent='Copied. Open the Instagram chat and paste it there.'}
+ catch{$('said').style.whiteSpace='pre-line';$('said').textContent='Copying was blocked. Select this text instead:\n'+m}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(e.id)was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;if(e.value!==b)e.value=c}})})</script>
+</body></html>
