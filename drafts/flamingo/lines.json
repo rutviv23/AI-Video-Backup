@@ -1,0 +1,49 @@
+{
+ "duration": 21.812,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Gray! Baby flamingos hatch gray and fluffy, not pink.",
+   "start": 0.2,
+   "end": 3.452
+  },
+  {
+   "i": 1,
+   "text": "The pink comes from their food: tiny algae and shrimp.",
+   "start": 3.652,
+   "end": 6.651
+  },
+  {
+   "i": 2,
+   "text": "Those are full of a red-orange pigment.",
+   "start": 6.901,
+   "end": 8.926
+  },
+  {
+   "i": 3,
+   "text": "Their body stores it in new feathers as they grow.",
+   "start": 9.176,
+   "end": 11.692
+  },
+  {
+   "i": 4,
+   "text": "It takes several years to turn pink.",
+   "start": 11.942,
+   "end": 13.741
+  },
+  {
+   "i": 5,
+   "text": "Without those foods, new feathers come in pale.",
+   "start": 13.991,
+   "end": 16.349
+  },
+  {
+   "i": 6,
+   "text": "So pink is not how flamingos are born. Every flamingo starts out",
+   "start": 16.599,
+   "end": 20.762
+  }
+ ]
+}

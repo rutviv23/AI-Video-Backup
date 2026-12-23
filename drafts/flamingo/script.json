@@ -1,0 +1,22 @@
+{
+ "title": "Why Are Flamingos Pink",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Smithsonian National Zoo, Why Are Flamingos Pink (chicks hatch white-gray; carotenoid pigments from algae and brine shrimp turn feathers pink; takes several years)",
+  "Live Science, Why Are Flamingos Pink (hatch drab gray; carotenoids in algae and crustaceans; pigment stored in new feathers; paler feathers if diet lacks carotenoids)"
+ ],
+ "lines": [
+  { "text": "Gray! Baby flamingos hatch gray and fluffy, not pink.", "caps": "*gray | baby *flamingos | hatch gray and *fluffy | not *pink", "gap": 0.2 },
+  { "text": "The pink comes from their food: tiny algae and shrimp.", "caps": "the *pink | comes from their *food | tiny *algae | and *shrimp" },
+  { "text": "Those are full of a red-orange pigment.", "caps": "those are full of | a *red-orange | *pigment" },
+  { "text": "Their body stores it in new feathers as they grow.", "caps": "their body *stores it | in *new feathers | as they *grow" },
+  { "text": "It takes several years to turn pink.", "caps": "it takes *several years | to turn *pink" },
+  { "text": "Without those foods, new feathers come in pale.", "caps": "without those *foods | new feathers | come in *pale" },
+  { "text": "So pink is not how flamingos are born. Every flamingo starts out", "caps": "so *pink | is not how | flamingos are *born | every *flamingo | starts *out" }
+ ]
+}
