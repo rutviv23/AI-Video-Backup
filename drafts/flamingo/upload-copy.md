@@ -1,0 +1,4 @@
+Title: Baby Flamingos Are Born Gray, Not Pink! 🦩 #shorts
+Category 27, private, notify false, made_for_kids false, default_language en
+Tags: flamingo, why are flamingos pink, flamingos, animal facts, science facts, shorts, learn why, did you know
+Description: Baby flamingos hatch gray and fluffy, not pink! Their pink color comes from their food: tiny algae and shrimp full of red-orange carotenoid pigment. The body stores the pigment in new feathers as they grow, and it takes several years to turn pink. Without those foods, new feathers come in paler. Question: would you rather see a gray baby flamingo or a bright pink grown-up one? Sources: Smithsonian National Zoo (nationalzoo.si.edu, Why Are Flamingos Pink); Live Science (livescience.com, Why Are Flamingos Pink). Facts that blow your mind! Follow Learn Why! for a new fact every day. Narrated with an AI voice and animated in code.

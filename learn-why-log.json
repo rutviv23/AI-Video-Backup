@@ -697,6 +697,22 @@
    "draft": "drafts/space-silent",
    "videoId": "aRCUlOtcxTM",
    "url": "https://www.youtube.com/watch?v=aRCUlOtcxTM"
+  },
+  {
+   "id": null,
+   "title": "Baby Flamingos Are Born Gray, Not Pink! 🦩 #shorts",
+   "category": "Animals (Wednesday)",
+   "topic": "Why flamingos are pink (hatch gray; carotenoids from algae and shrimp stored in new feathers; several years; paler feathers without the diet); from gpt_queue",
+   "date": "2026-12-23",
+   "privacy": "not uploaded",
+   "status": "Zapier upload throttled (429 x4, then throttled without retry); MP4 sent to Rutvi to upload manually",
+   "format": "English af_heart, 21.8 s, bright Lantern Tale, loop ending",
+   "format_version": "short-v3",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html"
+   ],
+   "draft": "drafts/flamingo"
   }
  ],
  "learnings": [
