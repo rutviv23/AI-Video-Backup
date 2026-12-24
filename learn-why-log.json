@@ -715,6 +715,23 @@
    "draft": "drafts/flamingo",
    "videoId": "k1XhWPwFrCM",
    "url": "https://www.youtube.com/watch?v=k1XhWPwFrCM"
+  },
+  {
+   "id": null,
+   "videoId": null,
+   "title": "Why Do We Get Deja Vu? 🧠✨ #shorts",
+   "category": "Psychology (Thursday)",
+   "topic": "Deja vu (feeling of familiarity with no real memory; most people feel it, most common in young people; ideas: forgotten similar place, familiar-signal false alarm; no agreed theory)",
+   "date": "2026-12-24",
+   "privacy": "not uploaded",
+   "status": "NOT UPLOADED: YouTube/Zapier 429 on 5 attempts; MP4 sent to Rutvi via SendUserFile",
+   "format": "English af_heart, 26.6 s, bright Lantern Tale, loop ending",
+   "format_version": "short-v3",
+   "sources": [
+    "https://www.livescience.com/health/psychology/what-is-the-science-behind-deja-vu",
+    "https://kids.frontiersin.org/articles/10.3389/frym.2015.00001"
+   ],
+   "draft": "drafts/deja-vu"
   }
  ],
  "learnings": [
