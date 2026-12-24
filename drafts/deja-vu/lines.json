@@ -1,0 +1,49 @@
+{
+ "duration": 26.644,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Deja vu! Your brain swears you've lived this exact moment before.",
+   "start": 0.2,
+   "end": 4.003
+  },
+  {
+   "i": 1,
+   "text": "But you haven't. It's a feeling of memory with no real memory behind it.",
+   "start": 4.203,
+   "end": 8.334
+  },
+  {
+   "i": 2,
+   "text": "Most people feel it at least once, and it's most common in young people.",
+   "start": 8.584,
+   "end": 12.457
+  },
+  {
+   "i": 3,
+   "text": "One idea: the place looks like somewhere you saw and forgot.",
+   "start": 12.707,
+   "end": 15.951
+  },
+  {
+   "i": 4,
+   "text": "Another: your brain's familiar signal fires by mistake.",
+   "start": 16.201,
+   "end": 19.42
+  },
+  {
+   "i": 5,
+   "text": "Scientists still aren't sure which one is right.",
+   "start": 19.67,
+   "end": 21.743
+  },
+  {
+   "i": 6,
+   "text": "Nobody knows exactly why, but that strange feeling is called",
+   "start": 21.993,
+   "end": 25.594
+  }
+ ]
+}

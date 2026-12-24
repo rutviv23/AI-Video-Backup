@@ -1,0 +1,44 @@
+{
+ "title": "Why Do We Get Deja Vu",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Live Science, What is the science behind deja vu (about two-thirds of people report it; more common in young people; memory-familiarity and Cleary Gestalt familiarity ideas; no agreed theory)",
+  "Frontiers for Young Minds, What is Deja Vu (feeling of familiarity produced in the temporal lobe; most common ages 15-25; cause still a mystery)"
+ ],
+ "lines": [
+  {
+   "text": "Deja vu! Your brain swears you've lived this exact moment before.",
+   "caps": "*deja vu | your brain *swears | you've lived this | *exact moment | before",
+   "gap": 0.2
+  },
+  {
+   "text": "But you haven't. It's a feeling of memory with no real memory behind it.",
+   "caps": "but you *haven't | it's a feeling of *memory | with no *real memory | behind it"
+  },
+  {
+   "text": "Most people feel it at least once, and it's most common in young people.",
+   "caps": "most people *feel it | at least *once | most common in | *young people"
+  },
+  {
+   "text": "One idea: the place looks like somewhere you saw and forgot.",
+   "caps": "one *idea | the place looks like | somewhere you *saw | and *forgot"
+  },
+  {
+   "text": "Another: your brain's familiar signal fires by mistake.",
+   "caps": "*another | your brain's | *familiar signal | fires by *mistake"
+  },
+  {
+   "text": "Scientists still aren't sure which one is right.",
+   "caps": "scientists *still | aren't *sure | which one | is *right"
+  },
+  {
+   "text": "Nobody knows exactly why, but that strange feeling is called",
+   "caps": "nobody *knows | exactly *why | but that *strange feeling | is *called"
+  }
+ ]
+}
