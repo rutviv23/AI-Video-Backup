@@ -733,6 +733,23 @@
    ],
    "draft": "drafts/deja-vu",
    "url": "https://www.youtube.com/watch?v=AYb3BeWQrvA"
+  },
+  {
+   "id": null,
+   "title": "Why Is the Deep Ocean Pitch Black? 🌊✨ #shorts",
+   "category": "Mystery (Friday): everyday question",
+   "topic": "Deep ocean has no sunlight below 1,000 m (NOAA); about three quarters of animals in Monterey Bay (surface to 4,000 m) can make light (MBARI, Live Science); from gpt_queue",
+   "date": "2026-12-25",
+   "privacy": "not uploaded",
+   "status": "Zapier YouTube upload returned 429 then 'throttled without retry' after 5 tries; MP4 sent to Rutvi to upload manually",
+   "format": "English af_heart, 22.3 s, bright Lantern Tale, loop ending",
+   "format_version": "short-v3",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/light_travel.html",
+    "https://www.mbari.org/news/new-study-shows-that-three-quarters-of-deep-sea-animals-make-their-own-light/",
+    "https://www.livescience.com/58653-75-percent-of-ocean-animals-glow.html"
+   ],
+   "draft": "drafts/deep-ocean"
   }
  ],
  "learnings": [
