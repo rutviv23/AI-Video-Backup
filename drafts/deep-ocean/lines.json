@@ -1,0 +1,49 @@
+{
+ "duration": 22.252,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's no sunlight at all deep in the ocean.",
+   "start": 0.2,
+   "end": 2.715
+  },
+  {
+   "i": 1,
+   "text": "Below one thousand meters, it's pitch black.",
+   "start": 2.915,
+   "end": 5.437
+  },
+  {
+   "i": 2,
+   "text": "Even at two hundred meters, almost no light is left.",
+   "start": 5.687,
+   "end": 8.748
+  },
+  {
+   "i": 3,
+   "text": "So many animals down there make their own light.",
+   "start": 8.998,
+   "end": 11.264
+  },
+  {
+   "i": 4,
+   "text": "In one big study, about three quarters could glow.",
+   "start": 11.514,
+   "end": 14.22
+  },
+  {
+   "i": 5,
+   "text": "They flash to find food, hide, or scare enemies.",
+   "start": 14.47,
+   "end": 17.296
+  },
+  {
+   "i": 6,
+   "text": "And that's why the dark sea glows with living lights, because",
+   "start": 17.546,
+   "end": 20.402
+  }
+ ]
+}

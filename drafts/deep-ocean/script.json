@@ -1,0 +1,23 @@
+{
+ "title": "Deep Ocean Has No Sunlight",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.6,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "NOAA National Ocean Service, How far does light travel in the ocean? (no sunlight below 1,000 m; rarely significant light beyond 200 m)",
+  "MBARI, Three quarters of deep-sea animals make their own light (Monterey Bay, surface to 4,000 m)",
+  "Live Science, Shining Sea: 75 Percent of Ocean's Animals Glow"
+ ],
+ "lines": [
+  {"text": "There's no sunlight at all deep in the ocean.", "caps": "there's *no sunlight | at all *deep | in the *ocean", "gap": 0.2},
+  {"text": "Below one thousand meters, it's pitch black.", "caps": "below *one thousand | *meters | it's *pitch black"},
+  {"text": "Even at two hundred meters, almost no light is left.", "caps": "even at *two hundred | *meters | almost *no light | is left"},
+  {"text": "So many animals down there make their own light.", "caps": "so many *animals | down there | make their | *own light"},
+  {"text": "In one big study, about three quarters could glow.", "caps": "in one *big study | about *three quarters | could *glow"},
+  {"text": "They flash to find food, hide, or scare enemies.", "caps": "they *flash | to find *food | *hide | or scare *enemies"},
+  {"text": "And that's why the dark sea glows with living lights, because", "caps": "and that's *why | the dark *sea | glows with | *living lights | *because"}
+ ]
+}
