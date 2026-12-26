@@ -754,13 +754,13 @@
    "url": "https://www.youtube.com/watch?v=GhXG6smMT9Y"
   },
   {
-   "id": null,
+   "id": "fEf4UkP6Itw",
    "title": "The Taj Mahal Changes Color All Day! 🕌✨ #shorts",
    "category": "India (Saturday): everyday question",
    "topic": "Why the Taj Mahal changes color through the day (same white marble, light changes: pink sunrise, white noon, orange sunset; built 1632-1647; smoke and dust turn it yellow-brown; clay mud pack cleaning)",
    "date": "2026-12-26",
-   "privacy": "not uploaded",
-   "status": "YouTube upload throttled (429 x4, then 'throttled without retry' x2); MP4 sent to Rutvi via SendUserFile for manual upload",
+   "privacy": "private",
+   "status": "uploaded private on retry, awaiting Rutvi to publish",
    "format": "English af_heart, 26.4 s, bright Lantern Tale, loop ending",
    "format_version": "short-v3",
    "sources": [
@@ -768,7 +768,9 @@
     "https://sustainability.gatech.edu/hg/news/2014/12/10/carbon-soot-particles-dust-blamed-discoloring-indias-taj-mahal",
     "https://www.thetravel.com/taj-mahal-india-color-change/"
    ],
-   "draft": "drafts/taj-mahal"
+   "draft": "drafts/taj-mahal",
+   "videoId": "fEf4UkP6Itw",
+   "url": "https://www.youtube.com/watch?v=fEf4UkP6Itw"
   }
  ],
  "learnings": [
