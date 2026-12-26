@@ -1,0 +1,49 @@
+{
+ "duration": 26.427,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The Taj Mahal changes color all day long.",
+   "start": 0.2,
+   "end": 2.594
+  },
+  {
+   "i": 1,
+   "text": "It's pearly pink at sunrise, bright white at noon, and orange at sunset.",
+   "start": 2.794,
+   "end": 6.883
+  },
+  {
+   "i": 2,
+   "text": "But the white marble never changes. Only the sunlight does.",
+   "start": 7.133,
+   "end": 10.688
+  },
+  {
+   "i": 3,
+   "text": "It took about fifteen years to build, from sixteen thirty-two to sixteen forty-seven.",
+   "start": 10.938,
+   "end": 15.808
+  },
+  {
+   "i": 4,
+   "text": "Today, smoke and dust turn the marble yellow-brown.",
+   "start": 16.058,
+   "end": 19.088
+  },
+  {
+   "i": 5,
+   "text": "So workers clean it with a clay mud pack!",
+   "start": 19.338,
+   "end": 21.384
+  },
+  {
+   "i": 6,
+   "text": "And every single day, the Taj Mahal changes color",
+   "start": 21.634,
+   "end": 24.577
+  }
+ ]
+}

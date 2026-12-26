@@ -1,0 +1,23 @@
+{
+ "title": "Taj Mahal Changes Color",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.6,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Smithsonian Magazine, Eight Secrets of the Taj Mahal (pearly pink at sunrise, white at noon, orange-bronze at sunset; built 1632-1647; mud-pack cleaning)",
+  "Georgia Tech, carbon soot and dust blamed for discoloring the Taj Mahal (brownish cast; clay cleaning)",
+  "TheTravel, Taj Mahal changes color with time of day and sunlight"
+ ],
+ "lines": [
+  {"text": "The Taj Mahal changes color all day long.", "caps": "the *Taj Mahal | changes *color | all *day long", "gap": 0.2},
+  {"text": "It's pearly pink at sunrise, bright white at noon, and orange at sunset.", "caps": "*pearly pink | at sunrise | bright *white | at noon | and *orange | at sunset"},
+  {"text": "But the white marble never changes. Only the sunlight does.", "caps": "but the *white marble | *never changes | only the *sunlight | does"},
+  {"text": "It took about fifteen years to build, from sixteen thirty-two to sixteen forty-seven.", "caps": "it took about *fifteen years | to build | from *sixteen thirty-two | to *sixteen forty-seven"},
+  {"text": "Today, smoke and dust turn the marble yellow-brown.", "caps": "today *smoke | and *dust | turn the marble | *yellow-brown"},
+  {"text": "So workers clean it with a clay mud pack!", "caps": "so *workers | clean it with | a *clay | *mud pack"},
+  {"text": "And every single day, the Taj Mahal changes color", "caps": "and every *single day | the *Taj Mahal | changes *color"}
+ ]
+}
