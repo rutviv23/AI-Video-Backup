@@ -1,0 +1,43 @@
+{
+ "duration": 22.766,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Hot spots and cold spots are hiding inside your microwave!",
+   "start": 0.2,
+   "end": 3.807
+  },
+  {
+   "i": 1,
+   "text": "Waves bounce around the metal box and crash into each other.",
+   "start": 4.007,
+   "end": 7.129
+  },
+  {
+   "i": 2,
+   "text": "Where they team up, food gets hot. Where they cancel out, it stays cool.",
+   "start": 7.379,
+   "end": 11.276
+  },
+  {
+   "i": 3,
+   "text": "These spots are only about six centimeters apart!",
+   "start": 11.526,
+   "end": 14.078
+  },
+  {
+   "i": 4,
+   "text": "So the plate spins to carry your food through all of them.",
+   "start": 14.328,
+   "end": 16.992
+  },
+  {
+   "i": 5,
+   "text": "That spinning plate hides a secret inside every microwave:",
+   "start": 17.242,
+   "end": 20.716
+  }
+ ]
+}

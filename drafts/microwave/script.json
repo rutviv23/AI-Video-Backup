@@ -1,0 +1,22 @@
+{
+ "title": "Microwave Hot Spots",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "COMSOL, Why Does a Microwave Heat Food Unevenly? (about 2.45 GHz, wavelength about 12 cm, standing waves make a checkered pattern of strong and weak spots; turntable moves food through them)",
+  "Science ABC, Why Do We Need a Turntable in Microwaves? (hot spots from constructive interference, cold spots from destructive; roughly every 6 cm; marshmallow test)",
+  "TU Delft Show the Physics, Hot spots in the microwave (spacing between hot spots is half a wavelength; papadum demo; food must rotate for even heating)"
+ ],
+ "lines": [
+  {"text": "Hot spots and cold spots are hiding inside your microwave!", "caps": "*hot spots | and *cold spots | are *hiding inside | your *microwave", "gap": 0.2},
+  {"text": "Waves bounce around the metal box and crash into each other.", "caps": "waves *bounce | around the *metal box | and *crash | into each other"},
+  {"text": "Where they team up, food gets hot. Where they cancel out, it stays cool.", "caps": "where they *team up | food gets *hot | where they *cancel out | it stays *cool"},
+  {"text": "These spots are only about six centimeters apart!", "caps": "these spots are | only about *six | *centimeters | apart"},
+  {"text": "So the plate spins to carry your food through all of them.", "caps": "so the plate *spins | to carry your *food | through *all | of them"},
+  {"text": "That spinning plate hides a secret inside every microwave:", "caps": "that *spinning plate | hides a *secret | inside every | *microwave"}
+ ]
+}
