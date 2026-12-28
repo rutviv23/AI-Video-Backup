@@ -1,0 +1,22 @@
+{
+ "title": "Goosebumps",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 1.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "NIH Research Matters, What goosebumps are for (arrector pili muscles pull hairs upright; traps warmth in furry animals; little use for humans; 2020 Cell mouse study: goosebumps and nerves may help hair stem cells grow new hair in cold)",
+  "Live Science, Why do we get goosebumps? (one arrector pili muscle per hair; vestigial from long-haired mammal ancestors; fluffed fur insulates and makes animals look bigger; cold, fear or strong emotions)"
+ ],
+ "lines": [
+  {"text": "A leftover from your furry ancestors: that's what goosebumps are!", "caps": "a *leftover | from your *furry | *ancestors | that's what *goosebumps are", "gap": 0.2},
+  {"text": "Under your skin, every hair has its own tiny muscle.", "caps": "under your *skin | every *hair | has its own | *tiny muscle"},
+  {"text": "When you're cold or scared, it pulls the hair straight up.", "caps": "when you're *cold | or *scared | it *pulls the hair | straight *up"},
+  {"text": "On a furry animal, that traps warm air and makes it look bigger.", "caps": "on a *furry animal | that *traps | *warm air | and looks *bigger"},
+  {"text": "But we have so little body hair that it barely helps us.", "caps": "but we have so *little | body *hair | it *barely | helps us"},
+  {"text": "In mice, scientists think it may even help grow new hair!", "caps": "in *mice | scientists think | it may help | grow *new hair"},
+  {"text": "So next time you get chills, remember what goosebumps really are:", "caps": "so next time | you get *chills | remember what | goosebumps *really are"}
+ ]
+}

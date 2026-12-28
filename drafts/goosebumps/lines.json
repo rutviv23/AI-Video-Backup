@@ -1,0 +1,49 @@
+{
+ "duration": 25.54,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A leftover from your furry ancestors: that's what goosebumps are!",
+   "start": 0.2,
+   "end": 3.775
+  },
+  {
+   "i": 1,
+   "text": "Under your skin, every hair has its own tiny muscle.",
+   "start": 3.975,
+   "end": 6.993
+  },
+  {
+   "i": 2,
+   "text": "When you're cold or scared, it pulls the hair straight up.",
+   "start": 7.243,
+   "end": 10.001
+  },
+  {
+   "i": 3,
+   "text": "On a furry animal, that traps warm air and makes it look bigger.",
+   "start": 10.251,
+   "end": 13.627
+  },
+  {
+   "i": 4,
+   "text": "But we have so little body hair that it barely helps us.",
+   "start": 13.877,
+   "end": 16.7
+  },
+  {
+   "i": 5,
+   "text": "In mice, scientists think it may even help grow new hair!",
+   "start": 16.95,
+   "end": 19.969
+  },
+  {
+   "i": 6,
+   "text": "So next time you get chills, remember what goosebumps really are:",
+   "start": 20.219,
+   "end": 23.49
+  }
+ ]
+}
