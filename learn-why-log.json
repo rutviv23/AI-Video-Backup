@@ -754,7 +754,7 @@
    "url": "https://www.youtube.com/watch?v=GhXG6smMT9Y"
   },
   {
-   "id": "I-D1SIC7YgY",
+   "id": "fEf4UkP6Itw",
    "title": "The Taj Mahal Changes Color All Day! 🕌✨ #shorts",
    "category": "India (Saturday): everyday question",
    "topic": "Why the Taj Mahal changes color through the day (same white marble, light changes: pink sunrise, white noon, orange sunset; built 1632-1647; smoke and dust turn it yellow-brown; clay mud pack cleaning)",
@@ -769,17 +769,17 @@
     "https://www.thetravel.com/taj-mahal-india-color-change/"
    ],
    "draft": "drafts/taj-mahal",
-   "videoId": "I-D1SIC7YgY",
-   "url": "https://www.youtube.com/watch?v=I-D1SIC7YgY"
+   "videoId": "fEf4UkP6Itw",
+   "url": "https://www.youtube.com/watch?v=fEf4UkP6Itw"
   },
   {
-   "id": "microwave-pending",
+   "id": "I-D1SIC7YgY",
    "title": "Your Microwave Has Hidden Hot and Cold Spots! 🔥🧊 #shorts",
    "category": "Random (Sunday: everyday science)",
    "topic": "Microwave hot and cold spots (standing waves, 2.45 GHz, ~12 cm wavelength, spots ~6 cm apart, turntable moves food through them)",
    "date": "2026-12-27",
-   "privacy": "not uploaded",
-   "status": "NOT UPLOADED: Zapier YouTube upload returned 429 five times over ~15 min, then throttled without retry. MP4 sent to Rutvi; source in drafts/microwave; re-render with the skill if needed. Upload as private when quota allows.",
+   "privacy": "private",
+   "status": "uploaded private on retry, awaiting Rutvi to publish",
    "format": "English af_heart, 22.8 s, bright Lantern Tale, loop ending",
    "format_version": "short-v3",
    "sources": [
@@ -787,7 +787,9 @@
     "https://www.scienceabc.com/innovation/why-do-we-need-a-turntable-in-microwaves",
     "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
    ],
-   "draft": "drafts/microwave"
+   "draft": "drafts/microwave",
+   "videoId": "I-D1SIC7YgY",
+   "url": "https://www.youtube.com/watch?v=I-D1SIC7YgY"
   }
  ],
  "learnings": [
