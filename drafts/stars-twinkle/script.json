@@ -1,0 +1,22 @@
+{
+ "title": "Why Do Stars Twinkle",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.8,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Hong Kong Observatory, Why do stars twinkle? (temperature differences in air bend starlight; astronauts do not see stars twinkle)",
+  "ScienceABC, Why Do Stars Twinkle, But The Sun And Planets Do Not? (turbulent air refracts light from point-like stars; stars do not twinkle from space)"
+ ],
+ "lines": [
+  {"text": "Stars don't actually twinkle.", "caps": "*stars | don't actually | *twinkle", "gap": 0.2},
+  {"text": "Their light travels for years in a steady beam.", "caps": "their light | *travels | for years | in a *steady beam"},
+  {"text": "Then, in the last split second, it hits our air.", "caps": "then in the | *last split second | it hits | our *air"},
+  {"text": "Warm and cool pockets of air bend the light, over and over.", "caps": "*warm and cool | pockets of air | *bend the light | over and *over"},
+  {"text": "So the star seems to flicker, even though it shines steadily.", "caps": "so the star | seems to *flicker | even though it | shines *steadily"},
+  {"text": "Astronauts in space don't see stars twinkle at all.", "caps": "*astronauts | in *space | don't see stars | twinkle at *all"},
+  {"text": "So when you see one twinkle, remember...", "caps": "so when you | see one *twinkle | *remember"}
+ ]
+}
