@@ -792,20 +792,22 @@
       "url": "https://www.youtube.com/watch?v=I-D1SIC7YgY"
     },
     {
-      "id": null,
+      "id": "tjicM-4e9G8",
       "title": "Why Do Stars Twinkle? Stars Don't Actually Twinkle! ✨ #shorts",
       "category": "Space (Tuesday): everyday question",
       "topic": "Why stars twinkle (atmospheric turbulence bends starlight; steady from space)",
       "date": "2026-12-29",
-      "privacy": "not uploaded",
-      "status": "Zapier YouTube upload returned HTTP 429 on 4 attempts ~3 min apart; MP4 sent to Rutvi via SendUserFile to upload manually as private",
+      "privacy": "private",
+      "status": "uploaded private on retry, awaiting Rutvi to publish",
       "format": "English af_heart, 20.6 s, bright, loop ending",
       "format_version": "short-v3",
       "sources": [
         "https://www.hko.gov.hk/en/education/earth-science/general/00356-why-do-stars-twinkle.html",
         "https://www.scienceabc.com/nature/universe/why-do-stars-twinkle-but-the-sun-planets-doesnt"
       ],
-      "draft": "drafts/stars-twinkle"
+      "draft": "drafts/stars-twinkle",
+      "videoId": "tjicM-4e9G8",
+      "url": "https://www.youtube.com/watch?v=tjicM-4e9G8"
     }
   ],
   "learnings": [
