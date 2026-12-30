@@ -1,0 +1,49 @@
+{
+ "duration": 22.271,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This head tilt might mean your dog knows lots of words.",
+   "start": 0.2,
+   "end": 3.166
+  },
+  {
+   "i": 1,
+   "text": "Scientists tested forty dogs, and seven had learned toy names.",
+   "start": 3.366,
+   "end": 7.114
+  },
+  {
+   "i": 2,
+   "text": "Those seven tilted their heads almost half the time!",
+   "start": 7.364,
+   "end": 10.27
+  },
+  {
+   "i": 3,
+   "text": "Regular dogs? Only two percent of the time.",
+   "start": 10.52,
+   "end": 13.052
+  },
+  {
+   "i": 4,
+   "text": "Each dog even has its own favorite side.",
+   "start": 13.302,
+   "end": 15.674
+  },
+  {
+   "i": 5,
+   "text": "Why they do it is still not fully known.",
+   "start": 15.924,
+   "end": 17.817
+  },
+  {
+   "i": 6,
+   "text": "So that head tilt? It may mean your dog is listening hard.",
+   "start": 18.068,
+   "end": 21.122
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Why Do Dogs Tilt Their Heads",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Smithsonian Magazine, Why Do Dogs Tilt Their Heads? New Study Offers Clues (Animal Cognition study, Eotvos Lorand University)",
+  "Sommese et al. 2022, Animal Cognition, Talk-to-tilt: head tilting in gifted word learner dogs (PMC9107419)"
+ ],
+ "lines": [
+  {"text": "This head tilt might mean your dog knows lots of words.", "caps": "this *head tilt | might mean | your dog | knows *lots of words", "gap": 0.2},
+  {"text": "Scientists tested forty dogs, and seven had learned toy names.", "caps": "scientists *tested | forty *dogs | seven had learned | *toy names"},
+  {"text": "Those seven tilted their heads almost half the time!", "caps": "those *seven | tilted their *heads | almost *half | the time"},
+  {"text": "Regular dogs? Only two percent of the time.", "caps": "*regular dogs | only *two percent | of the time"},
+  {"text": "Each dog even has its own favorite side.", "caps": "each *dog | even has | its own | *favorite side"},
+  {"text": "Why they do it is still not fully known.", "caps": "*why | they do it | is still | not *fully known"},
+  {"text": "So that head tilt? It may mean your dog is listening hard.", "caps": "so that *head tilt | it may mean | your dog | is *listening hard"}
+ ]
+}
