@@ -1,0 +1,49 @@
+{
+ "duration": 24.978,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your brain can still catch your name, even when you're not listening.",
+   "start": 0.2,
+   "end": 3.395
+  },
+  {
+   "i": 1,
+   "text": "In a loud crowd, you tune out most voices.",
+   "start": 3.595,
+   "end": 6.057
+  },
+  {
+   "i": 2,
+   "text": "Scientists call it the cocktail party effect.",
+   "start": 6.307,
+   "end": 8.748
+  },
+  {
+   "i": 3,
+   "text": "In a classic test, a third of people still heard their name in a voice they were ignoring.",
+   "start": 8.998,
+   "end": 13.55
+  },
+  {
+   "i": 4,
+   "text": "People with lower working memory noticed it more: sixty-five percent, versus twenty.",
+   "start": 13.8,
+   "end": 18.843
+  },
+  {
+   "i": 5,
+   "text": "Your brain seems to keep a tiny watch for your name.",
+   "start": 19.093,
+   "end": 21.758
+  },
+  {
+   "i": 6,
+   "text": "So even when you think you're not listening,",
+   "start": 22.008,
+   "end": 23.828
+  }
+ ]
+}

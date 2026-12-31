@@ -1,0 +1,22 @@
+{
+ "title": "Why You Hear Your Own Name in a Crowd",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Conway, Cowan and Bunting 2001, The cocktail party phenomenon revisited: the importance of working memory capacity (Psychonomic Bulletin & Review)",
+  "Cocktail party effect, Wikipedia / ScienceABC (term coined by Colin Cherry, 1953)"
+ ],
+ "lines": [
+  {"text": "Your brain can still catch your name, even when you're not listening.", "caps": "your *brain | can still catch | your *name | even when you're | not *listening", "gap": 0.2},
+  {"text": "In a loud crowd, you tune out most voices.", "caps": "in a *loud crowd | you *tune out | most *voices"},
+  {"text": "Scientists call it the cocktail party effect.", "caps": "*scientists | call it the | *cocktail party | effect"},
+  {"text": "In a classic test, a third of people still heard their name in a voice they were ignoring.", "caps": "in a *classic test | a *third | of people still | heard their *name | in a voice | they were *ignoring"},
+  {"text": "People with lower working memory noticed it more: sixty-five percent, versus twenty.", "caps": "people with | *lower | working memory | noticed it *more | *sixty-five percent | versus *twenty"},
+  {"text": "Your brain seems to keep a tiny watch for your name.", "caps": "your *brain | seems to keep | a *tiny watch | for your *name"},
+  {"text": "So even when you think you're not listening,", "caps": "so *even when | you think | you're not *listening"}
+ ]
+}
