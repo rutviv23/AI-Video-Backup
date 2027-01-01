@@ -1,0 +1,21 @@
+{
+ "title": "Why You See Faces in Everything",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "UNSW Sydney, Why the brain is programmed to see faces in everyday objects (Palmer and Clifford, Psychological Science, 2020)",
+  "University of Sydney, Man in the moon: why our brains see human faces everywhere (Alais et al., Proc. Royal Society B, 2021)"
+ ],
+ "lines": [
+  {"text": "A face, even in a power outlet! Your brain just saw one.", "caps": "a *face | even in a | power *outlet | your *brain | just saw *one", "gap": 0.2},
+  {"text": "But it's just two slots and a hole.", "caps": "but it's just | two *slots | and a *hole"},
+  {"text": "Your brain uses a shortcut: two eyes above a mouth.", "caps": "your brain | uses a *shortcut | two *eyes | above a *mouth"},
+  {"text": "Scientists call it face pareidolia, and you even read its mood.", "caps": "*scientists | call it | face *pareidolia | and you even | read its *mood"},
+  {"text": "Missing a real face is worse than spotting a fake one.", "caps": "*missing | a real *face | is worse than | spotting a *fake one"},
+  {"text": "So your brain is always ready to spot", "caps": "so your *brain | is always | ready to *spot"}
+ ]
+}

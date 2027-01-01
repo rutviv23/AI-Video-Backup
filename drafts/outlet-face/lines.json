@@ -1,0 +1,43 @@
+{
+ "duration": 19.097,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A face, even in a power outlet! Your brain just saw one.",
+   "start": 0.2,
+   "end": 3.439
+  },
+  {
+   "i": 1,
+   "text": "But it's just two slots and a hole.",
+   "start": 3.639,
+   "end": 5.174
+  },
+  {
+   "i": 2,
+   "text": "Your brain uses a shortcut: two eyes above a mouth.",
+   "start": 5.424,
+   "end": 8.432
+  },
+  {
+   "i": 3,
+   "text": "Scientists call it face pareidolia, and you even read its mood.",
+   "start": 8.682,
+   "end": 12.339
+  },
+  {
+   "i": 4,
+   "text": "Missing a real face is worse than spotting a fake one.",
+   "start": 12.589,
+   "end": 15.662
+  },
+  {
+   "i": 5,
+   "text": "So your brain is always ready to spot",
+   "start": 15.912,
+   "end": 17.947
+  }
+ ]
+}
