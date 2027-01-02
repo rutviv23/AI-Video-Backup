@@ -1,0 +1,49 @@
+{
+ "duration": 23.717,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Henna, a leaf paste, can stain your skin for up to two weeks!",
+   "start": 0.2,
+   "end": 3.51
+  },
+  {
+   "i": 1,
+   "text": "At first, the stain is bright orange.",
+   "start": 3.71,
+   "end": 5.746
+  },
+  {
+   "i": 2,
+   "text": "Then it slowly darkens to a deep reddish brown over about three days.",
+   "start": 5.996,
+   "end": 9.809
+  },
+  {
+   "i": 3,
+   "text": "The dye, called lawsone, sticks to keratin, a protein in your skin.",
+   "start": 10.059,
+   "end": 13.809
+  },
+  {
+   "i": 4,
+   "text": "Palms and feet stain darkest because that skin is the thickest.",
+   "start": 14.059,
+   "end": 17.704
+  },
+  {
+   "i": 5,
+   "text": "It fades as your skin sheds, in one to three weeks.",
+   "start": 17.954,
+   "end": 20.659
+  },
+  {
+   "i": 6,
+   "text": "And that is the whole secret of",
+   "start": 20.909,
+   "end": 22.567
+  }
+ ]
+}

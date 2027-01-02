@@ -1,0 +1,22 @@
+{
+ "title": "Why Henna Stains Your Skin",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.25,
+ "music": "bed",
+ "sources": [
+  "Science Insights, How to Use Henna on Skin (lawsone binds keratin; darkens 24-48 h by oxidation; darkest where skin is thickest; fades as cells shed)",
+  "Wikipedia, Henna and Lawsone (orange stain darkens over about three days; palms and soles darkest; fades in one to three weeks)"
+ ],
+ "lines": [
+  {"text": "Henna, a leaf paste, can stain your skin for up to two weeks!", "caps": "*henna | a leaf *paste | can stain your *skin | for up to | two *weeks", "gap": 0.2},
+  {"text": "At first, the stain is bright orange.", "caps": "at first | the stain is | bright *orange"},
+  {"text": "Then it slowly darkens to a deep reddish brown over about three days.", "caps": "then it slowly *darkens | to a deep | reddish *brown | over about | three *days"},
+  {"text": "The dye, called lawsone, sticks to keratin, a protein in your skin.", "caps": "the dye | called *lawsone | sticks to *keratin | a *protein | in your skin"},
+  {"text": "Palms and feet stain darkest because that skin is the thickest.", "caps": "*palms and feet | stain *darkest | because that skin | is the *thickest"},
+  {"text": "It fades as your skin sheds, in one to three weeks.", "caps": "it *fades | as your skin *sheds | in one to | three *weeks"},
+  {"text": "And that is the whole secret of", "caps": "and that is | the whole *secret | of"}
+ ]
+}
